@@ -1,0 +1,21 @@
+{
+  "pilar": "Notícia do dia",
+  "tema": "Verão de El Niño no Rio e o efeito nos prédios",
+  "slides": [
+    {"tipo": "capa", "titulo": "O verão do Rio vai ser *pesado.* E o seu prédio sente.", "sub": "Calor forte e temporal alternando. Veja o que isso faz com a fachada.", "foto": {"commons": "File:Prédios em Copacabana.jpg"}, "botao": "Deslize para ver"},
+    {"tipo": "numero", "titulo": "Choveu como *não se via* há muito tempo", "numero": "29 anos", "legenda": "de registros", "corpo": "Setembro e outubro de 2026 foram os meses mais chuvosos para esse período em 29 anos de medições do Alerta Rio.", "fonte": "Alerta Rio, citado pelo Diário do Rio (12/11/2026)"},
+    {"tipo": "texto", "titulo": "E agora vem o *calor*", "corpo": "A previsão é de **ondas de calor mais frequentes e mais longas** a partir de meados de dezembro, alternando com chuvas fortes, efeito do El Niño.", "chips": ["Sol forte de dia", "Temporal no fim da tarde", "Umidade alta o tempo todo"], "faixa": "Fonte: Diário do Rio, 26/11/2026"},
+    {"tipo": "texto", "titulo": "O que isso faz *na fachada*", "secoes": [["Umidade", "Chuva seguida de calor úmido é o ambiente preferido de fungos e algas. A fachada escurece mais rápido."], ["Sol e chuva", "Esquenta e esfria várias vezes. Rejunte e vedação trabalham mais e mostram onde já estavam fracos."], ["Escorrimento", "Muita chuva carrega a sujeira acumulada e marca a fachada em listras."]]},
+    {"tipo": "texto", "titulo": "Checklist do síndico *antes do verão*", "chips": ["Calhas e ralos desentupidos", "Rejunte e pastilhas sem falhas", "Manchas novas de umidade", "Vedação das janelas em dia", "Fachada limpa para enxergar defeitos"]},
+    {"tipo": "texto", "titulo": "Fachada limpa *mostra o problema*", "drone": "spray", "corpo": "No Rio, a **autovistoria predial é obrigatória**. Com a fachada limpa, fica mais fácil enxergar trinca, falha de rejunte e revestimento solto antes que virem obra grande."},
+    {"tipo": "cta", "titulo": "Seu prédio está *pronto* pro verão?", "drone": "lateral", "caixa": "Salva o checklist e manda pro síndico.", "caixa_sub": "Dúvidas? Fale com a RJ VANT pelo WhatsApp na bio."}
+  ],
+  "legenda": "O Rio acabou de passar pelos meses de setembro e outubro mais chuvosos em 29 anos de registros do Alerta Rio. E a previsão é de ondas de calor mais frequentes a partir de meados de dezembro, alternando com temporais.\n\nPra fachada do prédio isso significa mais umidade, mais fungo e mais sujeira escorrendo. Arrasta pro lado e veja o checklist rápido pra fazer antes do verão.\n\nSalva e manda pro síndico do seu prédio. Fontes: Alerta Rio e Diário do Rio.",
+  "hashtags": ["riodejaneiro", "verao", "sindico", "limpezadefachada", "condominio"],
+  "musica": {"clima": "verão carioca, animada sem ser frenética", "busca": ["samba", "verão", "summer vibes"]},
+  "fontes": [
+    "https://diariodorio.com/rio-de-janeiro/2026/11/12/rio-se-prepara-para-verao-com-calor-intenso-e-temporais-sob-influencia-do-el-nino-veja-os-bairros-que-preocupam.html",
+    "https://diariodorio.com/meio-ambiente/2026/11/26/chuvas-e-ventos-fortes-ja-sao-consequencia-do-el-nino-no-rio-mas-o-apice-do-calor-extremo-ainda-esta-por-vir.html",
+    "Site rjvant.com: guia sobre autovistoria predial no Rio"
+  ]
+}

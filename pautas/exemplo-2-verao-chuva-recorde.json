@@ -1,0 +1,120 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Notícia do dia",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Choveu como não chovia há *29 anos*. Agora vem o calor.",
+   "sub": "O que isso faz com o seu prédio.",
+   "foto": {
+    "url": "https://live.staticflickr.com/2670/3985103470_b0fa4f80f8_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O recorde",
+   "titulo": "Setembro e outubro de 2026 no Rio",
+   "numero": "29 anos",
+   "legenda": "sem nada parecido nos registros",
+   "texto": "Foram os meses mais chuvosos para esse período em 29 anos de medições do Alerta Rio.",
+   "fonte": "Alerta Rio, citado pelo Diário do Rio (12/11/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/396/31357802883_2d8b7d9d2c_b.jpg",
+    "credito": "Foto: mattk1979 · CC BY-SA 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "foto",
+   "kicker": "O que vem agora",
+   "titulo": "E o calor *ainda vai apertar*",
+   "texto": "A previsão é de ondas de calor mais frequentes e mais longas a partir de meados de dezembro, alternando com temporais. É o El Niño.",
+   "fonte": "Diário do Rio (26/11/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/7013/6757668703_dd1a25e268_b.jpg",
+    "credito": "Foto: matheuslotero · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Na fachada",
+   "titulo": "Calor + chuva = *fachada sofrendo*",
+   "chips": [
+    "Umidade alimenta fungo e alga",
+    "Sol e temporal forçam rejunte e vedação",
+    "Chuva forte arrasta a sujeira em listras"
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "Checklist do síndico *antes de janeiro*",
+   "chips": [
+    "Calhas e ralos desentupidos",
+    "Rejunte e pastilhas sem falhas",
+    "Manchas novas de umidade",
+    "Vedação das janelas em dia",
+    "Fachada limpa para enxergar defeitos"
+   ],
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Detalhe importante",
+   "titulo": "Fachada limpa *mostra o defeito*",
+   "texto": "No Rio, a autovistoria predial é obrigatória. Sem a camada de sujeira, trinca e revestimento solto aparecem antes de virar obra grande.",
+   "foto": {
+    "url": "https://live.staticflickr.com/5179/5401013659_f02718a908_b.jpg",
+    "credito": "Foto: Leandro returns · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio está *pronto pro verão?*",
+   "acoes": [
+    [
+     "Salva",
+     "o checklist pra usar em janeiro"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/5836/20776413534_b7445146c0_b.jpg",
+    "credito": "Foto: Maurice King · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "Choveu como não chovia há 29 anos. E agora vem o calor. 🌧️☀️\n\nSetembro e outubro de 2026 foram os meses mais chuvosos para o período em 29 anos de registros do Alerta Rio. E a previsão é de ondas de calor mais frequentes a partir de meados de dezembro, alternando com temporais.\n\nPra fachada do prédio isso é umidade, fungo e sujeira escorrendo. Arrasta pro checklist rápido antes de janeiro.\n\nSalva e manda pro síndico. Fontes: Alerta Rio e Diário do Rio.",
+ "hashtags": [
+  "riodejaneiro",
+  "verao",
+  "sindico",
+  "condominio",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "tensa no começo, virando verão",
+  "busca": [
+   "dramatic",
+   "summer",
+   "samba"
+  ]
+ },
+ "fontes": [
+  "https://diariodorio.com/rio-de-janeiro/2026/11/12/rio-se-prepara-para-verao-com-calor-intenso-e-temporais-sob-influencia-do-el-nino-veja-os-bairros-que-preocupam.html",
+  "https://diariodorio.com/meio-ambiente/2026/11/26/chuvas-e-ventos-fortes-ja-sao-consequencia-do-el-nino-no-rio-mas-o-apice-do-calor-extremo-ainda-esta-por-vir.html",
+  "Site rjvant.com: guia sobre autovistoria predial no Rio"
+ ]
+}

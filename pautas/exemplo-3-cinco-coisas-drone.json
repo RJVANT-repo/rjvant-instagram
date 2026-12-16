@@ -1,0 +1,127 @@
+{
+ "serie": "Bastidores do drone",
+ "pilar": "Bastidores da tecnologia",
+ "alvo_envio": "o amigo que curte tecnologia e o síndico",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "5 coisas que ninguém te conta sobre *lavar prédio com drone*",
+   "drone": "spray",
+   "botao": "A 3ª surpreende"
+  },
+  {
+   "tipo": "comparacao",
+   "titulo": "Quem fica *lá em cima?*",
+   "a": {
+    "rotulo": "Corda",
+    "foto": {
+     "commons": "File:Window Cleaner The Shard.jpg",
+     "posicao": "8% center"
+    },
+    "itens": [
+     "Pessoa pendurada",
+     "Risco de queda"
+    ]
+   },
+   "b": {
+    "rotulo": "Drone",
+    "foto": {
+     "arquivo": "assets/drone-spray.png"
+    },
+    "itens": [
+     "Piloto no chão",
+     "Ninguém em altura"
+    ]
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Coisa nº 1",
+   "titulo": "A água *não voa* junto",
+   "texto": "O drone voa com bateria. A água sobe por uma **mangueira** ligada a um ponto de água do próprio prédio. Por isso ele não precisa descer pra reabastecer.",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Coisa nº 2",
+   "titulo": "A água é *tratada* antes",
+   "texto": "Ela passa por um **desmineralizador**. Sem os minerais, seca sem deixar aquelas marquinhas brancas no vidro.",
+   "foto": {
+    "url": "https://live.staticflickr.com/5179/5401013659_f02718a908_b.jpg",
+    "credito": "Foto: Leandro returns · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Coisa nº 3",
+   "titulo": "A câmera *não espia* ninguém",
+   "texto": "Ela serve pra pilotar e fotografar a fachada. **Nada do lado de dentro das janelas é gravado.**",
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Coisa nº 4",
+   "titulo": "O prédio *não para*",
+   "texto": "Só fica isolada a área embaixo da face que está sendo lavada. Portaria, garagem e moradores seguem a rotina. Com as janelas daquela face fechadas, **a água não entra**.",
+   "drone": "spray"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Coisa nº 5",
+   "titulo": "Cada fachada tem *seu jeito*",
+   "chips": [
+    "Vidro e pele de vidro",
+    "ACM e pastilha",
+    "Granito e pedra",
+    "Textura e pintura",
+    "Telhado e placas solares"
+   ],
+   "texto": "Produto, diluição e pressão mudam pra cada superfície.",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual dessas você *não sabia?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o número da que te surpreendeu"
+    ],
+    [
+     "Manda",
+     "pro amigo que ama tecnologia"
+    ],
+    [
+     "Segue",
+     "pra ver os bastidores"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/3383/3330037332_a15d7b4e60_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "Lavar prédio com drone parece simples: é só voar e jogar água, né? Não é bem assim. 🚁\n\nA água não voa junto, ela é tratada antes de subir, a câmera não grava nada dentro das janelas e o prédio segue funcionando durante a limpeza.\n\nArrasta e conta nos comentários qual dessas você não sabia.\n\nQuer ver isso na fachada do seu prédio? WhatsApp no link da bio.",
+ "hashtags": [
+  "drone",
+  "tecnologia",
+  "limpezadefachada",
+  "riodejaneiro",
+  "bastidores"
+ ],
+ "musica": {
+  "clima": "tecnologia, energia positiva",
+  "busca": [
+   "electronic upbeat",
+   "tech house",
+   "funk instrumental"
+  ]
+ },
+ "fontes": [
+  "Site rjvant.com e llms.txt: fatos confirmados sobre o funcionamento do serviço"
+ ]
+}

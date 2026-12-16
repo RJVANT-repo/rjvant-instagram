@@ -1,0 +1,26 @@
+# Roteiro da tarefa diária: carrossel do @rj.vant
+
+Pasta base: `~/Documents/RJ VANT/04 Marca e redes sociais/Instagram`
+
+Leia antes `ESTRATEGIA-INSTAGRAM.md` (posicionamento, séries, visual, regras) e `VIRALIZACAO.md` (gancho, estrutura, linguagem). Use os três `pautas/exemplo-*.json` como modelo de qualidade e de formato.
+
+## Passos
+
+1. **Ver o dia.** Data de hoje e série do dia (tabela da estratégia). Leia `historico.md` para não repetir tema dos últimos 30 dias nem fórmula de capa dos últimos 7.
+2. **Pesquisar.** 3 a 5 buscas na web. Em dia de notícia: últimas 48 horas sobre Rio + clima, prédios, condomínio, obras, segurança em altura, drones. Em dia de dados: um número forte e verificável (Wikipedia, IBGE, Alerta Rio, INMET, prefeitura, imprensa séria). Anote a fonte e a data de cada número.
+3. **Definir o gancho e o alvo de envio.** Para quem a pessoa vai mandar o post? Escreva 5 capas possíveis e escolha a que dá mais vontade de arrastar (lacuna de curiosidade, número surpreendente ou contradição). Até 10 palavras, com o trecho principal em `*amarelo*`.
+4. **Buscar fotos.** `cd gerador && python3 buscar_fotos.py "termo em inglês ou português" --n 12`. Abra a `folha.png` gerada, escolha as mais bonitas e nítidas e copie `url` e `credito` do `opcoes.json`. Prefira fotos do próprio Rio. Use outra busca se nada prestar. Nunca use foto sem licença livre.
+5. **Escrever a pauta** em `pautas/AAAA-MM-DD-tema-curto.json`:
+   - 7 a 8 slides: `capa` → slide 2 que já entrega a primeira resposta → miolo com `dado`, `barras`, `foto`, `texto` ou `comparacao` → `cta`.
+   - Variar os tipos: pelo menos 1 `dado` ou `barras` e pelo menos 3 slides com foto.
+   - Texto de no máximo 40 palavras por slide. Títulos curtos.
+   - `fonte` em todo slide com número de fora. Links completos em `fontes`.
+   - `cta` com 3 ações (Comenta / Manda / Segue ou Salva) e uma foto de fundo.
+   - `legenda`: primeira linha repete o gancho, 3 a 5 linhas, pergunta e "manda pro...". 3 a 5 `hashtags`, sempre com `rioemdados` nos dias da série.
+   - `musica`: clima e 2 a 3 termos de busca.
+   - Português do Brasil, sem travessão.
+6. **Conferir as regras:** nada inventado sobre a RJ VANT; nada de Beira-Rio, Porto Alegre ou 1.500 m²/dia; sem marca ou modelo do drone; não dizer que o drone limpa prédio de qualquer altura.
+7. **Gerar:** `cd gerador && python3 gerar.py --icloud --hoje ../pautas/<arquivo>.json`
+8. **Revisar** `saidas/<pasta>/previa.jpg` e cada slide: texto cortado, foto ruim ou pixelada, slide vazio, erro de português, número sem fonte. Corrija e gere de novo.
+9. **Não publicar.** Quem publica é o Eric, pelo celular. Não faça login, não crie contas, não conecte apps.
+10. **Registrar** uma linha em `historico.md`: data, série, tema, fórmula de capa, pasta.

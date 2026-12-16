@@ -1,0 +1,143 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Curiosidade da cidade (dados)",
+ "alvo_envio": "o amigo que jura que o prédio mais alto fica no Centro",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O prédio mais alto do Rio *não fica no Centro*",
+   "sub": "E está no topo há 44 anos.",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O campeão",
+   "titulo": "Rio Sul Center, em *Botafogo*",
+   "numero": "163 m",
+   "legenda": "48 andares · pronto em 1982",
+   "texto": "Desde 1982, nenhum prédio da cidade passou dele.",
+   "fonte": "Wikipedia, List of tallest buildings in Rio de Janeiro (out/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "30% center"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "Ranking",
+   "titulo": "Os 6 prédios *mais altos* do Rio",
+   "unidade": " m",
+   "itens": [
+    {
+     "rotulo": "Rio Sul Center",
+     "detalhe": "Botafogo · 1982",
+     "valor": 163.1,
+     "destaque": true
+    },
+    {
+     "rotulo": "Ventura Towers",
+     "detalhe": "Centro · 2010",
+     "valor": 151.4
+    },
+    {
+     "rotulo": "Edifício Sedan",
+     "detalhe": "Centro · 1980",
+     "valor": 145.5
+    },
+    {
+     "rotulo": "Conde Pereira Carneiro",
+     "detalhe": "Centro · 1976",
+     "valor": 145
+    },
+    {
+     "rotulo": "Santos Dumont",
+     "detalhe": "Centro · 1975",
+     "valor": 140.8
+    },
+    {
+     "rotulo": "Cândido Mendes",
+     "detalhe": "Centro · 1982",
+     "valor": 140
+    }
+   ],
+   "fonte": "Wikipedia, List of tallest buildings in Rio de Janeiro (out/2026)"
+  },
+  {
+   "tipo": "foto",
+   "titulo": "5 dos 6 gigantes estão *no Centro*",
+   "texto": "É lá que se concentram as torres de escritório. O mais alto de todos foi a exceção e ficou em Botafogo.",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A cidade vertical",
+   "numero": "36",
+   "legenda": "prédios com mais de 100 metros",
+   "texto": "E só *2* passam de 150 m: o Rio Sul e o Ventura.",
+   "fonte": "Wikipedia, List of tallest buildings in Rio de Janeiro (out/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A pergunta que ninguém faz",
+   "titulo": "Quem limpa um vidro lá *no alto?*",
+   "texto": "Em prédio alto, o normal ainda é gente pendurada em corda ou em balancim. Hoje já existe outro jeito: **drone pilotado do chão**, sem ninguém trabalhando em altura.",
+   "foto": {
+    "commons": "File:Window Cleaner The Shard.jpg",
+    "posicao": "8% center"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual prédio do Rio você acha *mais bonito?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o prédio e o bairro"
+    ],
+    [
+     "Manda",
+     "pro amigo que jurava que era no Centro"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "O prédio mais alto do Rio não fica no Centro. 🏙️\n\nÉ o Rio Sul Center, em Botafogo: 163 metros, 48 andares, pronto em 1982. Desde então, ninguém passou dele. Dos 6 mais altos da cidade, 5 estão no Centro.\n\nArrasta pra ver o ranking completo.\n\nE aí, qual prédio do Rio você acha mais bonito? Manda pro amigo que jurava que o mais alto era no Centro.\n\nFonte: Wikipedia, lista dos prédios mais altos do Rio de Janeiro.",
+ "hashtags": [
+  "riodejaneiro",
+  "arquitetura",
+  "predios",
+  "curiosidades",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "urbana, confiante, ritmo médio",
+  "busca": [
+   "city",
+   "lo-fi hip hop",
+   "bossa nova"
+  ]
+ },
+ "fontes": [
+  "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Rio_de_Janeiro (editada em 01/10/2026)"
+ ]
+}

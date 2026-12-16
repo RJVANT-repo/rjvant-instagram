@@ -1,0 +1,17 @@
+{
+  "pilar": "Curiosidade da cidade",
+  "tema": "Por que a fachada dos prédios fica preta",
+  "slides": [
+    {"tipo": "capa", "titulo": "Por que a fachada do seu prédio *fica preta?*", "sub": "Não é só poeira. E a resposta muda o jeito certo de limpar.", "drone": "spray", "botao": "Deslize para entender"},
+    {"tipo": "texto", "titulo": "Não é só *sujeira*", "resposta": "Aquela camada escura costuma ser uma mistura de três coisas:", "secoes": [["Fuligem", "Fumaça de carro, ônibus e obra gruda na superfície, principalmente nas ruas mais movimentadas."], ["Fungos e algas", "Gostam de umidade e de pouco sol. Por isso a face mais sombreada do prédio costuma escurecer primeiro."], ["Sal da maresia", "Perto do mar, o sal fica na fachada e segura umidade e sujeira por mais tempo."]]},
+    {"tipo": "texto", "titulo": "E por que escorre *em listras?*", "corpo": "A chuva lava o alto do prédio e carrega a sujeira **sempre pelos mesmos caminhos**: cantos de janela, peitoris, juntas e frisos.\n\nCom o tempo, esse caminho vira uma mancha vertical. É aquele \"choro\" escuro embaixo de cada janela.", "chips": ["Cantos de janela", "Peitoris e marquises", "Juntas do revestimento"]},
+    {"tipo": "texto", "titulo": "Quem mora perto do mar *sente mais*", "foto": {"commons": "File:Prédios em Copacabana.jpg"}, "altura_foto": 480, "corpo": "O sal da maresia se acumula na fachada, nas esquadrias e no concreto. Por isso, na orla, a limpeza costuma precisar ser **mais frequente** do que no resto da cidade."},
+    {"tipo": "texto", "titulo": "Lavar *resolve?*", "resposta": "**Na maioria das vezes, sim.** Mas cada revestimento pede um cuidado:", "cards": ["Vidro", "Pastilha", "Granito e pedra", "Textura e pintura"], "corpo": "Produto, diluição e pressão mudam de uma superfície para outra. Mancha que volta muito rápido merece avaliação, porque pode indicar umidade vindo de dentro."},
+    {"tipo": "texto", "titulo": "Dá para limpar *sem ninguém pendurado*", "drone": "lateral", "chips": ["Drone pilotado do chão", "Água chega por mangueira", "Prédio segue funcionando"]},
+    {"tipo": "cta", "titulo": "Olha a fachada do *seu prédio* hoje", "sub": "Tem listra preta embaixo das janelas?", "drone": "spray", "caixa": "Conta nos comentários o seu bairro.", "caixa_sub": "E manda este post pro síndico do seu prédio."}
+  ],
+  "legenda": "Já reparou naquelas listras pretas embaixo das janelas dos prédios do Rio? Não é só poeira.\n\nA camada escura costuma juntar fuligem do trânsito, fungos e algas que gostam de umidade e, perto do mar, o sal da maresia. A chuva leva tudo pelos mesmos caminhos, e a mancha vira listra.\n\nArrasta pro lado pra entender e ver como dá pra limpar sem ninguém pendurado na fachada.\n\nConta aqui nos comentários: o prédio do seu bairro tem essas listras? Salva e manda pro síndico.",
+  "hashtags": ["limpezadefachada", "riodejaneiro", "condominio", "manutencaopredial", "drone"],
+  "musica": {"clima": "leve e curiosa, ritmo médio", "busca": ["lo-fi", "chill beat", "bossa nova instrumental"]},
+  "fontes": ["Site rjvant.com: guia sobre maresia e páginas por revestimento (fatos sobre o serviço)"]
+}
