@@ -1,6 +1,12 @@
 # Roteiro da tarefa diária: carrossel do @rj.vant
 
-Pasta base: `~/Documents/RJ VANT/04 Marca e redes sociais/Instagram`
+Repositório: https://github.com/RJVANT-repo/rjvant-instagram (público). Roda todo dia às 7h numa tarefa na nuvem do Claude.
+
+## Antes de começar (nuvem)
+
+- `git pull` na branch `main`.
+- Se não houver Chrome/Chromium: `pip install playwright && python -m playwright install --with-deps chromium`.
+- Se `gerador/cache-fotos` não existir, tudo bem: as fotos são baixadas na hora.
 
 Leia antes `ESTRATEGIA-INSTAGRAM.md` (posicionamento, séries, visual, regras) e `VIRALIZACAO.md` (gancho, estrutura, linguagem). Use os três `pautas/exemplo-*.json` como modelo de qualidade e de formato.
 
@@ -20,7 +26,8 @@ Leia antes `ESTRATEGIA-INSTAGRAM.md` (posicionamento, séries, visual, regras) e
    - `musica`: clima e 2 a 3 termos de busca.
    - Português do Brasil, sem travessão.
 6. **Conferir as regras:** nada inventado sobre a RJ VANT; nada de Beira-Rio, Porto Alegre ou 1.500 m²/dia; sem marca ou modelo do drone; não dizer que o drone limpa prédio de qualquer altura.
-7. **Gerar:** `cd gerador && python3 gerar.py --icloud --hoje ../pautas/<arquivo>.json`
-8. **Revisar** `saidas/<pasta>/previa.jpg` e cada slide: texto cortado, foto ruim ou pixelada, slide vazio, erro de português, número sem fonte. Corrija e gere de novo.
+7. **Gerar:** `cd gerador && python3 gerar.py --nuvem ../pautas/<arquivo>.json` (no Mac do Eric: `--icloud --hoje`). Isso substitui a pasta `hoje/` pelo post do dia.
+8. **Revisar** `saidas/<pasta>/previa.jpg` (ou `previa.png`) e cada slide: texto cortado, foto ruim ou pixelada, slide vazio, erro de português, número sem fonte. Corrija e gere de novo.
 9. **Não publicar.** Quem publica é o Eric, pelo celular. Não faça login, não crie contas, não conecte apps.
 10. **Registrar** uma linha em `historico.md`: data, série, tema, fórmula de capa, pasta.
+11. **Entregar:** `git add pautas hoje historico.md && git commit -m "Post do dia AAAA-MM-DD: tema" && git push origin main`. Confira que o push deu certo: é daí que o iPhone baixa os slides. Não suba a pasta `saidas/`.

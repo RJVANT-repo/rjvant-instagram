@@ -72,33 +72,25 @@ Manual completo de viralização: `VIRALIZACAO.md`.
 
 O que a pesquisa mostrou:
 - **Nenhum app oficial publica carrossel com música sozinho.** API do Instagram, Buffer, Later, Metricool, Publer, Composio e Contentdrips publicam carrossel, mas sem música. A música só entra pelo app do Instagram no celular.
-- **Nenhuma ferramenta consegue colocar um post nos rascunhos do app do Instagram.** Os rascunhos ficam guardados só no celular.
-- A única biblioteca que põe música automaticamente (instagrapi) é não oficial. O Eric decidiu não usar.
+- **Nenhuma ferramenta consegue colocar um post nos rascunhos do app do Instagram.** Os rascunhos ficam só no celular.
+- A biblioteca não oficial que põe música (instagrapi) foi descartada pelo Eric.
 
-Caminho escolhido: **o Claude prepara tudo, o Eric só escolhe a música e publica.**
+Caminho escolhido: **a nuvem prepara tudo, o Eric só escolhe a música e publica.**
 
-1. Todo dia, depois da rotina das 7h, os slides do dia ficam no iCloud Drive, em **RJ VANT Instagram/HOJE** (slides em JPG, legenda e sugestão de música).
-2. No iPhone, um atalho chamado "Post RJ VANT" (configuração única, passo a passo abaixo):
-   - salva os slides no álbum "RJ VANT" das Fotos;
-   - copia a legenda;
-   - abre o Instagram.
-3. No Instagram: **+** → **Post** → selecionar vários → tocar nos slides em ordem (são as fotos mais recentes) → **música** → colar a legenda → **Compartilhar**. Cerca de 1 minuto.
-4. Opcional: uma automação do iPhone avisa todo dia ao meio-dia "Post do dia pronto".
+1. Todo dia às 7h (horário de Brasília) uma tarefa na nuvem do Claude roda a `ROTINA-DIARIA.md` e sobe o post do dia para a pasta `hoje/` do repositório público https://github.com/RJVANT-repo/rjvant-instagram. Não depende do Mac ligado.
+2. No iPhone, o atalho **"Post RJ VANT"**: baixa os slides de `hoje/` para o álbum "RJ VANT" das Fotos, copia a legenda e abre o Instagram.
+3. No Instagram: **+** → **Post** → selecionar vários → tocar nos slides em ordem → **música** → colar a legenda → **Compartilhar**.
 
-### Atalho "Post RJ VANT" (montar uma vez no app Atalhos do iPhone)
+Endereços que o atalho usa:
+- lista de slides: https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slides.txt
+- cada slide: https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-01.jpg
+- legenda: https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/legenda.txt
 
-1. **Obter conteúdo da pasta**: iCloud Drive › RJ VANT Instagram › HOJE.
-2. **Filtrar arquivos**: tipo é imagem; ordenar por nome, A a Z.
-3. **Salvar no álbum de fotos**: álbum "RJ VANT".
-4. **Obter arquivo**: RJ VANT Instagram/HOJE/legenda.txt → **Obter texto da entrada** → **Copiar para a área de transferência**.
-5. **Abrir app**: Instagram.
-
-O Claude pode montar esse atalho junto com o Eric pelo Mac (o app Atalhos sincroniza com o iPhone), se ele quiser.
+Atenção: o repositório é público. Qualquer um com o link vê o post do dia antes de ele sair. Não colocar nele nada confidencial.
 
 ## 5. Rotina diária
 
-- Todo dia às 7h roda a tarefa agendada "Carrossel diário RJ VANT" neste Mac (precisa estar ligado e com o app do Claude aberto).
-- Ela segue `ROTINA-DIARIA.md`: pesquisa, escreve a pauta, busca fotos, gera os slides, revisa e deixa na pasta HOJE.
+- Tarefa na nuvem "Carrossel diário RJ VANT", todo dia às 7h. Segue `ROTINA-DIARIA.md`.
 - Nada é publicado pelo Claude. Quem publica é o Eric.
 
 ## 6. Arquivos
