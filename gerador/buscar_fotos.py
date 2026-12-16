@@ -102,7 +102,7 @@ def candidatos_commons(termo, vertical, n):
     """Plano B: busca direto no Wikimedia Commons, conferindo a licença de cada arquivo."""
     q = {"action": "query", "format": "json", "generator": "search", "gsrsearch": termo,
          "gsrnamespace": "6", "gsrlimit": "40", "prop": "imageinfo",
-         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "1600"}
+         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "2400"}
     dados = baixar_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q))
     paginas = sorted(dados.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     for pg in paginas:
@@ -110,7 +110,7 @@ def candidatos_commons(termo, vertical, n):
         if ii.get("mime") not in ("image/jpeg", "image/png"):
             continue
         w, h = ii.get("width") or 0, ii.get("height") or 0
-        if max(w, h) < 1000 or (vertical and h < w):
+        if max(w, h) < 1800 or (vertical and h < w):
             continue
         meta = ii.get("extmetadata", {})
         lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
@@ -121,7 +121,7 @@ def candidatos_commons(termo, vertical, n):
         autor = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:50] or "autor desconhecido"
         lic = "Domínio público" if ("public domain" in l or l.startswith("pd") or "cc0" in l) else lic
         url = ii.get("thumburl", ii["url"]).split("?")[0]
-        yield {"thumb": re.sub(r"/\d+px-", "/400px-", url), "url": url,
+        yield {"thumb": re.sub(r"/\d+px-", "/500px-", url), "url": url,
                "credito": f"Foto: {autor} · {lic} · Wikimedia Commons", "titulo": pg.get("title", ""),
                "pagina": ii.get("descriptionurl", ""), "tamanho": f"{w}x{h}"}
 
@@ -132,14 +132,18 @@ def buscar(termo, vertical=False, n=12, fonte=None):
     if pasta.exists():
         shutil.rmtree(pasta)
     pasta.mkdir(parents=True)
+    # Commons primeiro (fotos grandes); Openverse (Flickr, 1024 px) so completa se faltar.
     lista = []
-    if fonte != "commons":
+    if fonte != "openverse":
         try:
-            lista = list(candidatos_openverse(termo, vertical, n))
+            lista = list(candidatos_commons(termo, vertical, n))
         except Exception as e:
-            print(f"Openverse falhou ({e}); usando Wikimedia Commons.")
-    if not lista and fonte != "openverse":
-        lista = list(candidatos_commons(termo, vertical, n))
+            print(f"Commons falhou ({e}); tentando Openverse.")
+    if len(lista) < n and fonte != "commons":
+        try:
+            lista += list(candidatos_openverse(termo, vertical, n))
+        except Exception as e:
+            print(f"Openverse falhou ({e}).")
     opcoes, k = {}, 0
     for c in lista:
         if k >= n:

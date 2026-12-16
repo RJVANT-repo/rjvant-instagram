@@ -105,7 +105,7 @@ def baixar(url):
 def foto_commons(nome):
     nome = nome if nome.startswith("File:") else "File:" + nome
     q = urllib.parse.urlencode({"action": "query", "titles": nome, "prop": "imageinfo", "format": "json",
-                                "iiprop": "url|extmetadata", "iiurlwidth": "1600"})
+                                "iiprop": "url|extmetadata", "iiurlwidth": "2400"})
     req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA})
     pagina = next(iter(json.load(urllib.request.urlopen(req, timeout=30))["query"]["pages"].values()))
     if "imageinfo" not in pagina:
@@ -417,7 +417,7 @@ def renderizar(html_doc, destino, tmp):
     arq = Path(tmp) / (destino.stem + ".html")
     arq.write_text(html_doc, encoding="utf-8")
     subprocess.run(
-        [*chrome_cmd(tmp), "--force-device-scale-factor=1", f"--window-size={W},{H}", "--virtual-time-budget=5000",
+        [*chrome_cmd(tmp), "--force-device-scale-factor=2", f"--window-size={W},{H}", "--virtual-time-budget=5000",
          f"--screenshot={destino}", arq.as_uri()],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
     )
@@ -496,18 +496,22 @@ def gerar(pauta_path, icloud=False, hoje=False):
 
 
 def para_jpg(png, jpg):
-    """PNG -> JPG: sips no Mac, ffmpeg ou Pillow fora dele; sem nada disso, copia o PNG."""
-    if shutil.which("sips"):
-        subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "95", str(png), "--out", str(jpg)],
-                       check=True, capture_output=True)
-    elif Path(FFMPEG).exists():
-        subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(png), "-q:v", "2", str(jpg)], check=True)
+    """PNG em 2x -> JPG 1080x1350 nitido (Lanczos, qualidade 95, cor sem subamostragem)."""
+    try:
+        from PIL import Image
+        Image.open(png).convert("RGB").resize((W, H), Image.LANCZOS).save(
+            jpg, quality=95, subsampling=0, optimize=True)
+        return
+    except ImportError:
+        pass
+    if Path(FFMPEG).exists():
+        subprocess.run([FFMPEG, "-y", "-loglevel", "error", "-i", str(png), "-vf", f"scale={W}:{H}:flags=lanczos",
+                        "-pix_fmt", "yuvj444p", "-q:v", "1", str(jpg)], check=True)
+    elif shutil.which("sips"):
+        subprocess.run(["sips", "-z", str(H), str(W), "-s", "format", "jpeg", "-s", "formatOptions", "95",
+                        str(png), "--out", str(jpg)], check=True, capture_output=True)
     else:
-        try:
-            from PIL import Image
-            Image.open(png).convert("RGB").save(jpg, quality=92)
-        except ImportError:
-            shutil.copy(png, jpg.with_suffix(".png"))
+        shutil.copy(png, jpg.with_suffix(".png"))
 
 
 def preparar_hoje(pasta, destino=None):
