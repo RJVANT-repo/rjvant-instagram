@@ -1,0 +1,122 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Curiosidade da cidade (dados)",
+ "alvo_envio": "o amigo que mora no Rio e nunca subiu o Corcovado",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O Cristo Redentor *já levou raio* e perdeu um dedo",
+   "sub": "E está de pé há 95 anos.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Redentor_Over_Clouds_1.jpg/3840px-Redentor_Over_Clouds_1.jpg",
+    "credito": "Foto: Donatas Dabravolskas · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 35%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O tamanho dele",
+   "titulo": "Maior do que parece *de longe*",
+   "numero": "38 m",
+   "legenda": "30 m de estátua + 8 m de pedestal",
+   "texto": "De uma ponta do braço à outra são *28 m*. Inaugurado em 12 de outubro de 1931.",
+   "fonte": "Wikipedia, Christ the Redeemer (statue) (consultada em 16/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Christ_the_Redeemer-%28Corcovado%29_front_view.jpg/3840px-Christ_the_Redeemer-%28Corcovado%29_front_view.jpg",
+    "credito": "Foto: Mucio Scorzelli · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "A pele dele é de *pedra-sabão*",
+   "texto": "Por fora, a estátua é revestida de pedra-sabão, escolhida por durar bastante e ser fácil de trabalhar.",
+   "fonte": "Wikipedia, Christ the Redeemer (statue) (consultada em 16/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Christ_the_Redeemer_de_baixo.JPG/3840px-Christ_the_Redeemer_de_baixo.JPG",
+    "credito": "Foto: Brunomsb · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A virada",
+   "titulo": "Nem o Cristo *escapa do raio*",
+   "numero": "2014",
+   "legenda": "raio de 17 de janeiro soltou um dedo",
+   "texto": "Antes, outro raio atingiu a estátua em 10 de fevereiro de 2008.",
+   "fonte": "Wikipedia, Christ the Redeemer (statue) (consultada em 16/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Unique_Moment_with_the_Moon_and_Christ_the_Redeemer_2.jpg/3840px-Unique_Moment_with_the_Moon_and_Christ_the_Redeemer_2.jpg",
+    "credito": "Foto: Donatas Dabravolskas · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O conserto",
+   "titulo": "Restauro de *4 meses*",
+   "numero": "+60 mil",
+   "legenda": "pedaços de pedra usados em 2010",
+   "texto": "Vieram da mesma pedreira da estátua original.",
+   "fonte": "Wikipedia, Christ the Redeemer (statue) (consultada em 16/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Christ_the_Redeemer-%28Corcovado%29_side_view.jpg/3840px-Christ_the_Redeemer-%28Corcovado%29_side_view.jpg",
+    "credito": "Foto: Mucio Scorzelli · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 30%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O que isso diz do seu prédio",
+   "titulo": "Vento e chuva *cobram a conta*",
+   "texto": "Até um monumento precisa de **manutenção periódica** por causa do vento e da erosão. Fachada de prédio também. E hoje a limpeza já pode ser feita por **drone pilotado do chão**, sem ninguém pendurado.",
+   "fonte": "Wikipedia, Christ the Redeemer (statue) (consultada em 16/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg/3840px-Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 60%"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Você já subiu o *Corcovado?*",
+   "acoes": [
+    [
+     "Comenta",
+     "a primeira vez que você viu o Cristo de perto"
+    ],
+    [
+     "Manda",
+     "pro amigo que nunca subiu"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Brazil-01259_-_Christ_the_Redeemer_%2848990185192%29.jpg/3840px-Brazil-01259_-_Christ_the_Redeemer_%2848990185192%29.jpg",
+    "credito": "Foto: Dennis G. Jarvis · CC BY-SA 2.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  }
+ ],
+ "legenda": "O Cristo Redentor já levou raio e perdeu um dedo. ⚡\n\nEm 17 de janeiro de 2014, um raio soltou um dedo da estátua. Ela tem 38 m com o pedestal, 28 m de braço a braço e é revestida de pedra-sabão. Em 2010, a restauração usou mais de 60 mil pedaços de pedra da mesma pedreira.\n\nArrasta pra ver os números.\n\nE você, já subiu o Corcovado? Manda pro amigo carioca que nunca foi.\n\nFonte: Wikipedia, Christ the Redeemer (statue).",
+ "hashtags": [
+  "riodejaneiro",
+  "cristoredentor",
+  "curiosidades",
+  "rio",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "épica leve, verão carioca",
+  "busca": [
+   "cinematic",
+   "bossa nova",
+   "lo-fi hip hop"
+  ]
+ },
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue) (consultada em 16/12/2026)"
+ ]
+}
