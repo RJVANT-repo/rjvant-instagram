@@ -2,7 +2,10 @@
 """Busca fotos com licença livre para uso comercial (Openverse: Flickr, Wikimedia e outros).
 
 Uso:
-    python3 buscar_fotos.py "rio de janeiro aerial" [--vertical] [--n 12]
+    python3 buscar_fotos.py "rio de janeiro aerial" [--vertical] [--n 12] [--commons]
+
+Se o Openverse recusar (erro 429, comum na nuvem), busca sozinho no Wikimedia Commons.
+--commons vai direto ao Commons.
 
 Cria em cache-fotos/busca-<termo>/:
     folha.png        miniaturas numeradas, para escolher olhando
@@ -15,6 +18,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -68,33 +72,85 @@ def folha(pasta, k):
                        check=True, capture_output=True)
 
 
-def buscar(termo, vertical=False, n=12):
+def baixar_json(url, tentativas=3):
+    import time
+    for t in range(tentativas):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            return json.load(urllib.request.urlopen(req, timeout=30))
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or t == tentativas - 1:
+                raise
+            time.sleep(20 * (t + 1))
+
+
+def candidatos_openverse(termo, vertical, n):
     q = {"q": termo, "license_type": "commercial,modification", "page_size": str(min(n * 2, 20)),
          "mature": "false"}
     if vertical:
         q["aspect_ratio"] = "tall"
-    req = urllib.request.Request("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(q),
-                                 headers={"User-Agent": UA})
-    dados = json.load(urllib.request.urlopen(req, timeout=30))
+    dados = baixar_json("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(q), tentativas=2)
+    for r in dados.get("results", []):
+        if (r.get("width") or 0) < 900 and (r.get("height") or 0) < 900:
+            continue
+        yield {"thumb": r.get("thumbnail") or r["url"], "url": r["url"], "credito": credito(r),
+               "titulo": r.get("title", ""), "pagina": r.get("foreign_landing_url", ""),
+               "tamanho": f'{r.get("width")}x{r.get("height")}'}
+
+
+def candidatos_commons(termo, vertical, n):
+    """Plano B: busca direto no Wikimedia Commons, conferindo a licença de cada arquivo."""
+    q = {"action": "query", "format": "json", "generator": "search", "gsrsearch": termo,
+         "gsrnamespace": "6", "gsrlimit": "40", "prop": "imageinfo",
+         "iiprop": "url|size|mime|extmetadata", "iiurlwidth": "1600"}
+    dados = baixar_json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(q))
+    paginas = sorted(dados.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    for pg in paginas:
+        ii = (pg.get("imageinfo") or [{}])[0]
+        if ii.get("mime") not in ("image/jpeg", "image/png"):
+            continue
+        w, h = ii.get("width") or 0, ii.get("height") or 0
+        if max(w, h) < 1000 or (vertical and h < w):
+            continue
+        meta = ii.get("extmetadata", {})
+        lic = re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "")).strip()
+        l = lic.lower()
+        if not any(x in l for x in ("cc0", "public domain", "cc by", "cc-by", "pd")) or \
+                any(x in l for x in ("nc", "nd", "fair use")):
+            continue
+        autor = re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", "")).strip()[:50] or "autor desconhecido"
+        lic = "Domínio público" if ("public domain" in l or l.startswith("pd") or "cc0" in l) else lic
+        url = ii.get("thumburl", ii["url"]).split("?")[0]
+        yield {"thumb": re.sub(r"/\d+px-", "/400px-", url), "url": url,
+               "credito": f"Foto: {autor} · {lic} · Wikimedia Commons", "titulo": pg.get("title", ""),
+               "pagina": ii.get("descriptionurl", ""), "tamanho": f"{w}x{h}"}
+
+
+def buscar(termo, vertical=False, n=12, fonte=None):
+    """fonte: None (Openverse, e Commons se o Openverse recusar), "commons" ou "openverse"."""
     pasta = AQUI / "cache-fotos" / ("busca-" + re.sub(r"[^a-z0-9]+", "-", termo.lower()).strip("-"))
     if pasta.exists():
         shutil.rmtree(pasta)
     pasta.mkdir(parents=True)
+    lista = []
+    if fonte != "commons":
+        try:
+            lista = list(candidatos_openverse(termo, vertical, n))
+        except Exception as e:
+            print(f"Openverse falhou ({e}); usando Wikimedia Commons.")
+    if not lista and fonte != "openverse":
+        lista = list(candidatos_commons(termo, vertical, n))
     opcoes, k = {}, 0
-    for r in dados.get("results", []):
+    for c in lista:
         if k >= n:
             break
-        if (r.get("width") or 0) < 900 and (r.get("height") or 0) < 900:
-            continue
-        thumb = r.get("thumbnail") or r["url"]
         try:
-            req = urllib.request.Request(thumb, headers={"User-Agent": UA})
+            req = urllib.request.Request(c["thumb"], headers={"User-Agent": UA})
             (pasta / f"{k + 1:02d}.jpg").write_bytes(urllib.request.urlopen(req, timeout=30).read())
         except Exception:
             continue
         k += 1
-        opcoes[k] = {"url": r["url"], "credito": credito(r), "titulo": r.get("title", ""),
-                     "pagina": r.get("foreign_landing_url", ""), "tamanho": f'{r.get("width")}x{r.get("height")}'}
+        opcoes[k] = {key: c[key] for key in ("url", "credito", "titulo", "pagina", "tamanho")}
     (pasta / "opcoes.json").write_text(json.dumps(opcoes, ensure_ascii=False, indent=1), encoding="utf-8")
     if k:
         folha(pasta, k)
@@ -111,4 +167,5 @@ if __name__ == "__main__":
         n = int(sys.argv[sys.argv.index("--n") + 1])
         args = [a for a in args if a != str(n)]
     for t in args:
-        buscar(t, vertical="--vertical" in sys.argv, n=n)
+        buscar(t, vertical="--vertical" in sys.argv, n=n,
+               fonte="commons" if "--commons" in sys.argv else None)
