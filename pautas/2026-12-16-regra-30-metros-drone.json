@@ -1,0 +1,119 @@
+{
+ "serie": "Bastidores do drone",
+ "pilar": "Bastidores da tecnologia (regra de voo)",
+ "alvo_envio": "o síndico que está pensando em contratar lavagem de fachada com drone",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Drone precisa ficar *a 30 m de gente*. E a fachada?",
+   "sub": "A regra da ANAC que todo síndico deveria conhecer.",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A regra",
+   "titulo": "Distância mínima de *quem não tem nada a ver*",
+   "numero": "30 m",
+   "legenda": "na horizontal, de pessoas não envolvidas",
+   "texto": "Vale para drones de 250 g a 25 kg operando na regra comum da ANAC.",
+   "fonte": "ANAC, página Drones Classe 3 (consulta em 16/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A pegadinha",
+   "titulo": "A regra tem *duas saídas*",
+   "texto": "A distância deixa de valer se as pessoas por perto **concordarem** com a operação ou se houver uma **barreira mecânica** que isole e proteja quem não está envolvido.",
+   "chips": [
+    "Pessoas de acordo",
+    "Barreira que isola a área"
+   ],
+   "fonte": "ANAC, página Drones Classe 3 (consulta em 16/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Por isso a calçada *importa*",
+   "texto": "Quem lava fachada com drone precisa pensar no que está **embaixo** do prédio: pedestre, carro, portaria. Área isolada e aviso aos moradores fazem parte do serviço bem feito.",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O teto",
+   "titulo": "Tem regra *para cima* também",
+   "numero": "120 m",
+   "legenda": "(400 pés) de altura no enquadramento comum",
+   "texto": "Acima disso, a operação passa a exigir projeto autorizado pela ANAC. Drone não resolve *qualquer* prédio.",
+   "fonte": "ANAC, Drones Classe 3, e guia RBAC 100 de t4drones.com (consulta em 16/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Guia do síndico",
+   "titulo": "4 perguntas *antes de fechar*",
+   "texto": "**1.** O piloto e o drone estão em dia com a ANAC?\n**2.** O voo tem autorização de espaço aéreo (DECEA)?\n**3.** Como a calçada vai ser isolada?\n**4.** Tem seguro de responsabilidade civil?",
+   "foto": {
+    "commons": "File:Window Cleaner The Shard.jpg",
+    "posicao": "8% center"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio já perguntou *isso* ao fornecedor?",
+   "acoes": [
+    [
+     "Comenta",
+     "qual pergunta você não conhecia"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Salva",
+     "pra usar na hora do orçamento"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/2670/3985103470_b0fa4f80f8_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "Drone precisa ficar a 30 m de gente. E a fachada? 🚁\n\nPela regra da ANAC, drone de 250 g a 25 kg deve operar a pelo menos 30 metros, na horizontal, de pessoas não envolvidas. A distância deixa de valer se elas concordarem ou se houver barreira que isole a área. Por isso a calçada importa tanto quanto a fachada.\n\nTem teto também: cerca de 120 m de altura no enquadramento comum.\n\nArrasta e salva as 4 perguntas pra fazer antes de fechar o serviço.\n\nQual dessas você não conhecia? Manda pro síndico do seu prédio.\n\nFontes: ANAC (Drones Classe 3) e guia RBAC 100, consulta em 16/12/2026. Confirme sempre a norma vigente no site da ANAC.",
+ "hashtags": [
+  "drone",
+  "sindico",
+  "condominio",
+  "riodejaneiro",
+  "fachada"
+ ],
+ "musica": {
+  "clima": "tecnológica, curiosa, ritmo médio",
+  "busca": [
+   "tech",
+   "electronic chill",
+   "lo-fi hip hop"
+  ]
+ },
+ "fontes": [
+  "https://www.gov.br/anac/pt-br/assuntos/regulados/aviacao-geral/drones/aeronaves-nao-tripuladas-da-classe-3-com-peso-maximo-de-deco-lagem-maior-que-250g-e-ate-25-kg (consulta em 16/12/2026)",
+  "https://t4drones.com/rbac-100-drones/ (guia, consulta em 16/12/2026)"
+ ]
+}
