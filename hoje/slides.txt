@@ -1,7 +1,7 @@
-slide-01.jpg
-slide-02.jpg
-slide-03.jpg
-slide-04.jpg
-slide-05.jpg
-slide-06.jpg
-slide-07.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-01.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-02.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-03.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-04.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-05.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-06.jpg
+https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/slide-07.jpg

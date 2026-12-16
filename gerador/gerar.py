@@ -39,6 +39,7 @@ SAIDAS = AQUI.parent / "saidas"
 CACHE_FOTOS = AQUI / "cache-fotos"
 ICLOUD = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/RJ VANT Instagram"
 FFMPEG = shutil.which("ffmpeg") or "/opt/homebrew/bin/ffmpeg"
+URL_HOJE = "https://raw.githubusercontent.com/RJVANT-repo/rjvant-instagram/main/hoje/"
 UA = "rjvant-carrossel/1.0 (gerador interno de posts)"
 W, H = 1080, 1350
 
@@ -523,7 +524,8 @@ def preparar_hoje(pasta, destino=None):
         shutil.copy(pasta / nome, hoje / nome)
     (hoje / "post.txt").write_text(pasta.name + "\n", encoding="utf-8")
     imagens = sorted(p.name for p in hoje.glob("slide-*.*"))
-    (hoje / "slides.txt").write_text("\n".join(imagens) + "\n", encoding="utf-8")
+    # Endereços completos: o atalho do iPhone baixa um por um, nesta ordem.
+    (hoje / "slides.txt").write_text("\n".join(URL_HOJE + n for n in imagens), encoding="utf-8")
     return hoje
 
 
