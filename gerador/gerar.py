@@ -98,7 +98,15 @@ def baixar(url):
     destino = CACHE_FOTOS / (hashlib.sha1(url.encode()).hexdigest()[:16] + ext)
     if not destino.exists():
         req = urllib.request.Request(url, headers={"User-Agent": UA})
-        destino.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+        import time
+        for tentativa in range(6):
+            try:
+                destino.write_bytes(urllib.request.urlopen(req, timeout=60).read())
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or tentativa == 5:
+                    raise
+                time.sleep(20 * (tentativa + 1))  # Commons limita pedidos: espera e tenta de novo
     return destino
 
 

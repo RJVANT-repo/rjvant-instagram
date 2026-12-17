@@ -1,0 +1,133 @@
+{
+ "serie": "Guia do síndico",
+ "pilar": "Guia do síndico (lei da autovistoria)",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Seu prédio *deve um laudo* a cada 5 anos",
+   "sub": "A lei do Rio vale desde 2013. E tem multa todo mês.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A regra",
+   "titulo": "A *autovistoria* do Rio",
+   "numero": "5 anos",
+   "legenda": "intervalo máximo entre vistorias",
+   "texto": "Um engenheiro ou arquiteto avalia a **conservação, a estabilidade e a segurança** do prédio.",
+   "fonte": "Decreto Rio 37.426/2013, art. 1º (Legisweb, consultado em 17/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_Paoli_Building%2C_Rio_de_janeiro.jpg/3840px-De_Paoli_Building%2C_Rio_de_janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "A lei nasceu *de uma queda*",
+   "texto": "Ela foi criada depois que três prédios desabaram no Centro, em janeiro de 2012, segundo o CRECI-RJ.",
+   "fonte": "CRECI-RJ (out/2014) e Wikipédia, Desabamento de prédios no Rio de Janeiro em 2012 (consultada em 17/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg/3840px-Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A multa",
+   "titulo": "Ela *se repete* todo mês",
+   "numero": "5x",
+   "legenda": "o valor de referência do IPTU, por mês",
+   "texto": "A cobrança segue até o laudo ser entregue à prefeitura. Confira o valor atual com a prefeitura.",
+   "fonte": "CRECI-RJ, reportagem de out/2014 (valor da multa conforme noticiado na época)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Quem fica de fora",
+   "titulo": "Nem todo prédio *precisa*",
+   "chips": [
+    "Casas de uma ou duas famílias",
+    "Prédio com habite-se de menos de 5 anos",
+    "Até 2 andares e menos de 1.000 m²",
+    "Áreas de Especial Interesse Social"
+   ],
+   "fonte": "Decreto Rio 37.426/2013, art. 1º (Legisweb, consultado em 17/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A pegadinha",
+   "titulo": "Marquise ou varanda *na calçada?*",
+   "texto": "Aí **não tem isenção por tamanho**. Todas as fachadas precisam de vistoria, tenha o prédio quantos andares tiver.",
+   "fonte": "Decreto Rio 37.426/2013, art. 1º (Legisweb, consultado em 17/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E a limpeza?",
+   "titulo": "Fachada limpa *deixa o defeito à vista*",
+   "texto": "O laudo é feito por engenheiro ou arquiteto, o drone não substitui. Mas a limpeza por **drone pilotado do chão**, sem ninguém pendurado, ajuda a enxergar a fachada de verdade.",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quando foi o *último laudo* do seu prédio?",
+   "acoes": [
+    [
+     "Comenta",
+     "o ano do último laudo"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Facade_of_the_Rio_de_Janeiro_building.jpg/3840px-Facade_of_the_Rio_de_Janeiro_building.jpg",
+    "credito": "Foto: Apoptosical · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "Seu prédio deve um laudo a cada 5 anos. 🏢\n\nNo Rio, a autovistoria é lei desde 2013: um engenheiro ou arquiteto avalia conservação, estabilidade e segurança do prédio. O intervalo máximo é de 5 anos e a multa por não entregar se repete todo mês.\n\nCasa e prédio novo ficam de fora. Mas prédio com marquise ou varanda sobre a calçada precisa, em qualquer tamanho.\n\nArrasta pra ver quem está livre.\n\nE aí, quando foi o último laudo do seu prédio? Manda pro síndico do seu prédio.\n\nFontes: Decreto Rio 37.426/2013 e CRECI-RJ (2014).",
+ "hashtags": [
+  "riodejaneiro",
+  "sindico",
+  "condominio",
+  "autovistoria",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "curiosidade, leve, informativa",
+  "busca": [
+   "lo-fi hip hop",
+   "upbeat corporate",
+   "bossa nova"
+  ]
+ },
+ "fontes": [
+  "https://www.legisweb.com.br/legislacao/?id=256454 (Decreto Rio 37.426/2013, consultado em 17/12/2026)",
+  "https://creci-rj.gov.br/prefeitura-comecara-multar-predios-que-nao-fizeram-autovistoria-rio/ (out/2014)",
+  "https://pt.wikipedia.org/wiki/Desabamento_de_pr%C3%A9dios_no_Rio_de_Janeiro_em_2012",
+  "Páginas oficiais da prefeitura bloquearam acesso automático: periodicidade e isenções conferidas em duas fontes (Legisweb e CRECI-RJ), valor da multa só na reportagem de 2014"
+ ]
+}
