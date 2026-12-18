@@ -5,3 +5,4 @@
 - 16/12/2026 · Bastidores do drone · regra dos 30 m da ANAC e 4 perguntas para o síndico · capa: contradição/pergunta · 2026-12-16-regra-30-metros-drone · DESCARTADO pelo Eric
 - 16/12/2026 · Rio em Dados · Cristo Redentor: raio, dedo e restauro de 2010 · capa: contradição/curiosidade · 2026-12-16-cristo-redentor-raio · não publicado (post extra pedido pelo Eric para ver a qualidade das imagens)
 - 17/12/2026 · Guia do síndico · Autovistoria do Rio: laudo a cada 5 anos, multa e isenções · capa: pergunta/erro comum (deve um laudo) · 2026-12-17-autovistoria-laudo · não publicado
+- 18/12/2026 · Notícia do dia · Calor de 40 °C, alerta de tempestade com granizo e o que olhar na fachada · capa: notícia + você · 2026-12-18-calor-granizo-fachada · não publicado (fotos reaproveitadas: busca de fotos deu erro 429)

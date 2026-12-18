@@ -1,0 +1,129 @@
+{
+ "serie": "Notícia do dia",
+ "pilar": "Notícia do dia: clima e fachada",
+ "alvo_envio": "o síndico e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "40 °C na terça, granizo hoje. Sua *fachada aguenta?*",
+   "sub": "O alerta de tempestade vale até sábado.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Redentor_Over_Clouds_1.jpg/3840px-Redentor_Over_Clouds_1.jpg",
+    "credito": "Foto: Donatas Dabravolskas · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Terça (15)",
+   "titulo": "O Rio *ferveu*",
+   "numero": "40 °C",
+   "legenda": "máxima, com sensação de 46 °C",
+   "texto": "Na noite do mesmo dia, a chuva chegou à capital e à Região Metropolitana.",
+   "fonte": "Super Rádio Tupi, 16/12/2026 (Centro de Operações Rio)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2670/3985103470_b0fa4f80f8_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Hoje (18)",
+   "titulo": "Agora é a vez *do vento*",
+   "numero": "60 km/h",
+   "legenda": "ventos de 40 a 60 km/h, rajadas de 67",
+   "texto": "Alerta amarelo de tempestade, com **chance de granizo**. Hoje é o dia mais crítico na capital.",
+   "fonte": "Inmet, via O Tempo, 18/12/2026 (alerta amarelo de tempestade, 18 e 19/12)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Vento e granizo *testam* o que já estava frágil",
+   "texto": "Reboco, revestimento e vidro com defeito antigo são os primeiros a dar sinal. Também o que está pendurado: antena, toldo, vaso na varanda.",
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Depois da tempestade",
+   "titulo": "O que olhar *do chão*",
+   "chips": [
+    "Pedaços de reboco ou cerâmica na calçada",
+    "Revestimento torto, rachado ou saindo",
+    "Vidro ou esquadria trincada",
+    "Toldo, antena ou ar-condicionado fora do lugar"
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Viu algo?",
+   "titulo": "Isole a *calçada* primeiro",
+   "texto": "Avise o síndico, isole a área embaixo e chame um engenheiro ou arquiteto. Em emergência: **193** (Bombeiros) ou **199** (Defesa Civil).",
+   "fonte": "Telefones: Super Rádio Tupi, 16/12/2026",
+   "foto": {
+    "url": "https://live.staticflickr.com/2670/3985103470_b0fa4f80f8_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E o drone?",
+   "titulo": "Ele não faz *o laudo*",
+   "texto": "Quem avalia a estrutura é engenheiro ou arquiteto. A limpeza por **drone pilotado do chão**, sem ninguém pendurado, deixa a fachada limpa para o defeito aparecer.",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio já *olhou a fachada* hoje?",
+   "acoes": [
+    [
+     "Comenta",
+     "o que a chuva derrubou aí"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "40 °C na terça, granizo hoje. Sua fachada aguenta? ⛈️\n\nO Rio passou de um calorão de até 40 °C (sensação de 46 °C) para alerta de tempestade: ventos de 40 a 60 km/h, rajadas de 67 e chance de granizo.\n\nVento e granizo testam o que já estava frágil. Depois da chuva, olha do chão: reboco na calçada, revestimento torto, vidro trincado, toldo fora do lugar.\n\nViu algo? Isola a calçada e avisa o síndico. Em emergência: 193 ou 199.\n\nArrasta pra ver o checklist.\n\nE aí, o que a chuva derrubou no seu prédio? Manda pro síndico do seu prédio.\n\nFontes: Super Rádio Tupi (16/12/2026) e Inmet, via O Tempo (18/12/2026).",
+ "hashtags": [
+  "riodejaneiro",
+  "temporal",
+  "condominio",
+  "sindico",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "tensa, marcante, notícia",
+  "busca": [
+   "rain",
+   "dramatic cinematic",
+   "lo-fi storm"
+  ]
+ },
+ "fontes": [
+  "https://www.tupi.fm/rio/rio-tem-alerta-de-chuva-forte-e-raios-apos-dia-de-calor-de-40c/ (16/12/2026)",
+  "https://www.otempo.com.br/tempo/2026/12/18/tempestade-avanca-sobre-3-505-cidades-em-alerta-amarelo-ate-sabado-19-e-traz-granizo-e-ventos-de-60-km-h (18/12/2026, dados do Inmet)",
+  "Página do Inmet não consultada direto: valores vêm da reportagem. A máxima de 40 °C não informa a estação de medição. A matéria do O Tempo é inconsistente sobre o número de estados em alerta, por isso esse número não foi usado.",
+  "Fotos reaproveitadas: o buscador de fotos recebeu erro 429 (limite de requisições) do Wikimedia Commons e do Openverse durante toda a execução."
+ ]
+}
