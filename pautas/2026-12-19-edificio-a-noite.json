@@ -1,0 +1,139 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Prédios históricos do Rio (dados + obra em curso)",
+ "alvo_envio": "o amigo que ama o Centro do Rio e o síndico de prédio antigo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O primeiro arranha-céu da América Latina *fica no Rio*",
+   "sub": "E hoje a fachada dele está coberta por tela.",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Edifício A Noite, Praça Mauá",
+   "titulo": "Inaugurado em *1929*",
+   "numero": "102 m",
+   "legenda": "de altura, no Centro do Rio",
+   "texto": "Foi o mais alto da América Latina até o Martinelli, em São Paulo, passar dele.",
+   "fonte": "Diário do Rio, 26/10/2026; Wikipedia, Joseph Gire Building (consulta em 19/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Hoje, para comparar",
+   "numero": "36",
+   "legenda": "prédios do Rio passam de 100 metros",
+   "texto": "O mais alto, o Rio Sul Center, tem *163 m*. Em 1929, passar dos 100 m era façanha.",
+   "fonte": "Wikipedia, List of tallest buildings in Rio de Janeiro (out/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 60%"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Aqui nasceu a *Rádio Nacional*",
+   "texto": "O prédio abrigou o jornal A Noite e, em 1936, virou sede oficial da Rádio Nacional, a emissora das radionovelas e dos auditórios lotados.",
+   "fonte": "Diário do Rio, 15/11/2026",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 70%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A tela na fachada",
+   "titulo": "Prédio *tombado*, obra gigante",
+   "numero": "17 mil m²",
+   "legenda": "de tela fachadeira durante a recuperação",
+   "texto": "São cerca de **800 janelas**, a maioria será trocada. As do 22º andar e do hall serão restauradas.",
+   "fonte": "Diário do Rio, 26/10/2026",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 30%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O que a obra descobriu",
+   "titulo": "Achados *escondidos* há quase um século",
+   "chips": [
+    "As cores originais da fachada",
+    "Uma laje de cubetas, sistema antigo de concreto armado",
+    "Escada em espiral do 1º ao 22º andar, com a letra N no desenho",
+    "Previsão: virar 420 estúdios a partir de 2027"
+   ],
+   "fonte": "Diário do Rio, 26/10/2026",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E o seu prédio?",
+   "titulo": "Fachada antiga pede *olho técnico*",
+   "texto": "Prédio com décadas guarda reboco, cor e história na fachada. Antes de lavar ou reformar, avalie o estado dela. Em muitos casos, o drone lava e ajuda a inspecionar **pilotado do chão**, sem ninguém pendurado.",
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr",
+    "posicao": "center 20%"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual prédio do Centro você *quer ver restaurado?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o prédio e o motivo"
+    ],
+    [
+     "Manda",
+     "pro amigo que ama o Centro do Rio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "O primeiro arranha-céu da América Latina fica no Rio. 🏙️\n\nÉ o Edifício A Noite, na Praça Mauá: 102 metros, inaugurado em 1929. Foi sede da Rádio Nacional e hoje está em obra, com cerca de 17 mil m² de tela cobrindo a fachada tombada.\n\nA reforma já achou as cores originais do prédio e uma escada em espiral com a letra N no desenho. A previsão é virar 420 estúdios a partir de 2027.\n\nArrasta pra ver os números.\n\nQual prédio do Centro você quer ver restaurado? Manda pro amigo que ama o Centro do Rio.\n\nFontes: Diário do Rio (26/10/2026 e 15/11/2026) e Wikipedia.",
+ "hashtags": [
+  "riodejaneiro",
+  "centrodorio",
+  "arquitetura",
+  "predios",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "curiosa, nostálgica, ritmo médio",
+  "busca": [
+   "samba jazz",
+   "bossa nova",
+   "lo-fi hip hop"
+  ]
+ },
+ "fontes": [
+  "https://diariodorio.com/economia/mercado-imobiliario/2026/10/26/edificio-a-noite-revela-surpresas-escondidas-ha-quase-um-seculo-durante-obra-de-retrofit.html",
+  "https://diariodorio.com/variedades/2026/11/15/predio-de-23-andares-no-centro-do-rio-ja-foi-o-mais-alto-da-america-do-sul-e-abrigou-a-radio-nacional.html",
+  "https://en.wikipedia.org/wiki/Joseph_Gire_Building",
+  "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Rio_de_Janeiro"
+ ]
+}
