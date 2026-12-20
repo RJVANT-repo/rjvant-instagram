@@ -1,0 +1,132 @@
+{
+ "serie": "Drones pelo mundo",
+ "pilar": "Drones pelo mundo",
+ "alvo_envio": "o amigo que curte tecnologia e vai ver o Réveillon em Copacabana",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O Rio pôs *1.200 drones* no céu. Um dragão usou *10.183*",
+   "sub": "O recorde mundial mais que quadruplicou em 9 meses.",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Réveillon de Copacabana",
+   "titulo": "O show de drones da *virada 2025/26*",
+   "numero": "1.200",
+   "legenda": "drones formando imagens do Rio",
+   "texto": "Entre elas, um rosto humano que \"falava\" com o público. Foi destaque da programação da virada.",
+   "fonte": "CNN Brasil e Olhar Digital (30/12/2025)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "O recorde do dragão",
+   "titulo": "Drones em *um só desenho*",
+   "unidade": "",
+   "itens": [
+    {
+     "rotulo": "Réveillon do Rio",
+     "detalhe": "Copacabana · 31/12/2025",
+     "valor": 1200,
+     "rotulo_valor": "1.200"
+    },
+    {
+     "rotulo": "Recorde anterior",
+     "detalhe": "Ras Al Khaimah · 31/12/2025",
+     "valor": 2247,
+     "rotulo_valor": "2.247"
+    },
+    {
+     "rotulo": "Novo recorde: dragão",
+     "detalhe": "Texas · 28/09/2026",
+     "valor": 10183,
+     "rotulo_valor": "10.183",
+     "destaque": true
+    }
+   ],
+   "fonte": "Guinness World Records (out/2026) e CNN Brasil (30/12/2025). Recorde: maior criatura mítica formada por drones"
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Em uma semana",
+   "titulo": "Quantos drones *decolaram* no Texas",
+   "numero": "71.207",
+   "legenda": "drones lançados entre 27 e 30/09/2026",
+   "texto": "O recorde anterior era de 55.939. Tudo numa fazenda em Blue Ridge, no Texas.",
+   "fonte": "Guinness World Records (out/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Mesmo céu, *outro trabalho*",
+   "texto": "No show, o drone leva luz e desenha no ar. Em prédio alto do Rio, ele pode levar água e **lavar a fachada com o piloto no chão**.",
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Onde a RJ VANT entra",
+   "titulo": "Sem ninguém *pendurado*",
+   "texto": "A RJ VANT lava fachada com drone pilotado do chão, **sem ninguém trabalhando em altura**.",
+   "drone": "spray"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Quantos drones você acha que o Rio vai *pôr na virada?*",
+   "acoes": [
+    [
+     "Comenta",
+     "seu palpite de quantos drones"
+    ],
+    [
+     "Manda",
+     "pro amigo que vai pra Copacabana"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/3383/3330037332_a15d7b4e60_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "O Rio pôs 1.200 drones no céu. Um dragão usou 10.183. 🐉\n\nNa virada de 2025 para 2026, Copacabana teve um show com 1.200 drones. Em setembro de 2026, no Texas, um dragão de drones bateu o recorde mundial da categoria com 10.183 aparelhos, contra 2.247 do recorde anterior, de dezembro de 2025.\n\nArrasta pra ver os números e a diferença entre desenhar no céu e lavar uma fachada.\n\nE aí, quantos drones você acha que o Rio vai pôr na próxima virada? Manda pro amigo que vai pra Copacabana.\n\nFontes: Guinness World Records (out/2026), CNN Brasil e Olhar Digital (30/12/2025).",
+ "hashtags": [
+  "drones",
+  "riodejaneiro",
+  "reveillon",
+  "tecnologia",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "eletrônica animada, espetáculo, futurista",
+  "busca": [
+   "electronic epic",
+   "synthwave",
+   "tech house"
+  ]
+ },
+ "fontes": [
+  "https://www.guinnessworldrecords.com/news/commercial/2026/10/texan-night-sky-lit-up-with-over-70000-drones-during-record-breaking-aerial-performance (Guinness, out/2026: 71.207 drones em uma semana; dragão com 10.183 drones em 28/09/2026; recordes anteriores de 55.939 e 2.247 em 31/12/2025)",
+  "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rosto-humano-de-drones-vai-falar-com-as-pessoas-durante-reveillon-no-rio/ (CNN Brasil, 30/12/2025: 1.200 drones no Réveillon de Copacabana, rosto humano)",
+  "https://olhardigital.com.br/2025/12/30/carros-e-tecnologia/a-tecnologia-no-reveillon-de-copacabana/ (Olhar Digital, 30/12/2025: 1.200 drones)"
+ ]
+}
