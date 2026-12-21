@@ -1,0 +1,146 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Curiosidade da cidade (dados)",
+ "alvo_envio": "o amigo que ama arquitetura e o síndico de prédio com fachada de vidro",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Restaurar este prédio de 1945 custou *R$ 84 milhões*",
+   "sub": "Fica no Centro do Rio. Você já passou por ele.",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Vista_da_fachada_sul_do_Pal%C3%A1cio_Gustavo_Capanema.jpg",
+    "credito": "Foto: Henrique Liberal · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Palácio Capanema",
+   "titulo": "O restauro foi entregue em *maio de 2025*",
+   "numero": "R$ 84 mi",
+   "legenda": "investidos pelo Novo PAC no restauro",
+   "texto": "As obras começaram em fevereiro de 2019. O prédio foi reinaugurado em 20 de maio de 2025.",
+   "fonte": "Agência Brasil e Agência Gov (20/05/2025)",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pal%C3%A1cio_Capanema_-_vista_noturna.jpg",
+    "credito": "Foto: Fernanda Leite · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O tamanho da obra",
+   "titulo": "Um prédio de *16 pavimentos*",
+   "numero": "27.536 m²",
+   "legenda": "de área construída, em 16 pavimentos",
+   "texto": "Tombado em 1948, o prédio inteiro é patrimônio, até os móveis desenhados por Lúcio Costa.",
+   "fonte": "Agência Brasil e Agência Gov (20/05/2025)",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Gustavo_Capanema_Palace_%2811381268055%29.jpg",
+    "credito": "Foto: Wagner Tamanaha · CC BY-SA 2.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "Obra x restauro",
+   "titulo": "Restaurar levou *quase o mesmo tempo* que construir",
+   "unidade": " anos",
+   "itens": [
+    {
+     "rotulo": "Construção original",
+     "detalhe": "1937 a 1945",
+     "valor": 8,
+     "rotulo_valor": "8"
+    },
+    {
+     "rotulo": "Restauro",
+     "detalhe": "fev/2019 a mai/2025",
+     "valor": 6.25,
+     "rotulo_valor": "6,3",
+     "destaque": true
+    }
+   ],
+   "fonte": "Agência Brasil e Agência Gov (20/05/2025). Restauro: cálculo a partir das datas de início e de reinauguração."
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Quem desenhou",
+   "titulo": "Um time que *mudou* a arquitetura do país",
+   "texto": "Lúcio Costa liderou o projeto, com Niemeyer, Reidy e outros. Le Corbusier foi consultor, Burle Marx fez os jardins e Portinari pintou o painel de azulejos da entrada.",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/MESP1.JPG",
+    "credito": "Foto: Imagens AMB / Marcos Leite Almeida · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   },
+   "fonte": "Agência Brasil (20/05/2025)"
+  },
+  {
+   "tipo": "foto",
+   "titulo": "A fachada *respira* com sombra móvel",
+   "texto": "Os lados largos são de vidro. Do lado norte, brises móveis seguram o sol. Está entre os primeiros prédios do mundo a usar esse recurso.",
+   "fonte": "Wikipedia, Gustavo Capanema Palace, e memorial do Iphan (consulta em 21/12/2026)",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/MESP1.JPG",
+    "credito": "Foto: Imagens AMB / Marcos Leite Almeida · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E o vidro de hoje?",
+   "titulo": "Fachada de vidro também *fica suja*",
+   "texto": "Poeira, chuva e poluição deixam o vidro opaco. Em prédio alto, o normal ainda é gente em corda ou balancim. Existe outro jeito: **drone pilotado do chão**, sem ninguém em altura. Cada prédio pede avaliação antes.",
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Pal%C3%A1cio_Capanema_%283880892597%29.jpg",
+    "credito": "Foto: Alex Carvalho · CC BY-SA 2.0 · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual prédio do Rio merece *um restauro assim?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o prédio e o bairro"
+    ],
+    [
+     "Manda",
+     "pro amigo que ama arquitetura"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pal%C3%A1cio_Capanema_-_vista_noturna.jpg",
+    "credito": "Foto: Fernanda Leite · CC BY-SA 4.0 · Wikimedia Commons",
+    "posicao": "center 60%"
+   }
+  }
+ ],
+ "legenda": "Restaurar este prédio de 1945 custou R$ 84 milhões. 🏛️\n\nÉ o Palácio Capanema, no Centro do Rio: 16 pavimentos, 27.536 m², tombado em 1948. As obras começaram em fevereiro de 2019 e ele foi reinaugurado em maio de 2025.\n\nUm time de peso desenhou: Lúcio Costa, Niemeyer, Le Corbusier como consultor, Burle Marx nos jardins e Portinari nos azulejos.\n\nArrasta pra ver a comparação entre construir e restaurar.\n\nE aí, qual prédio do Rio merece um restauro assim? Manda pro amigo que ama arquitetura.\n\nFonte: Agência Brasil e Agência Gov (20/05/2025).",
+ "hashtags": [
+  "riodejaneiro",
+  "arquitetura",
+  "palaciocapanema",
+  "curiosidades",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "elegante, curiosa, bossa moderna",
+  "busca": [
+   "bossa nova",
+   "lo-fi hip hop",
+   "jazz suave"
+  ]
+ },
+ "fontes": [
+  "https://agenciabrasil.ebc.com.br/cultura/noticia/2025-05/palacio-capanema-sera-entregue-reformado-ao-publico-nesta-terca-feira (20/05/2025)",
+  "https://agenciagov.ebc.com.br/noticias/202505/presidente-lula-entrega-ordem-do-merito-cultural-e-reinaugura-palacio-capanema-no-rio (20/05/2025)",
+  "https://en.wikipedia.org/wiki/Gustavo_Capanema_Palace (consulta em 21/12/2026)",
+  "Memorial descritivo do Iphan (PDF no gov.br, não abriu para o robô; a informação sobre brise-soleil veio de resumo de busca e da Wikipedia, não conferida na página oficial)"
+ ]
+}
