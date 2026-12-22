@@ -1,0 +1,97 @@
+{
+ "serie": "Notícia do dia",
+ "pilar": "Notícia do dia",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Aviso de vento de *100 km/h*. O que no seu prédio pode cair?",
+   "sub": "5 itens pro síndico olhar hoje.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg/3840px-Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg",
+    "credito": "Foto: Gian Cornachini · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O aviso",
+   "titulo": "Inmet na semana das tempestades",
+   "numero": "100 km/h",
+   "legenda": "rajada prevista no aviso de perigo",
+   "texto": "É previsão, não medição. Mas na quarta (16/12) a Defesa Civil mandou 37 alertas severos a 34 municípios do estado e acionou 71 sirenes.",
+   "fonte": "Diário do Rio, com Inmet e Defesa Civil (17/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Edificio-Avenida-Central_Rio-Brazil.jpg/3840px-Edificio-Avenida-Central_Rio-Brazil.jpg",
+    "credito": "Foto: Acediscovery · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "A mesma semana",
+   "titulo": "Chuva em *24 horas*",
+   "unidade": " mm",
+   "itens": [
+    {"rotulo": "Duque de Caxias", "detalhe": "até 6h de 17/12", "valor": 96.8, "rotulo_valor": "96,8", "destaque": true},
+    {"rotulo": "Angra dos Reis", "detalhe": "até 6h de 17/12", "valor": 91.6, "rotulo_valor": "91,6"},
+    {"rotulo": "Campo Grande (Rio)", "detalhe": "até 6h de 17/12", "valor": 63.2, "rotulo_valor": "63,2"},
+    {"rotulo": "Barra/Riocentro (Rio)", "detalhe": "até 6h de 17/12", "valor": 52.8, "rotulo_valor": "52,8"}
+   ],
+   "fonte": "Alerta Rio e UOL, citados pelo Diário do Rio (17/12/2026)"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "O que ninguém lembra",
+   "titulo": "O vento *não pergunta* o que está solto",
+   "texto": "Vaso na sacada, toldo, antena e ar-condicionado externo são os primeiros a virar problema. Em prédio de frente pro vento, a rajada chega mais forte.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/At_Rio_de_Janeiro_2019_059.jpg/3840px-At_Rio_de_Janeiro_2019_059.jpg",
+    "credito": "Foto: Mike Peel (mikepeel.net) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "Checklist do síndico *antes da ventania*",
+   "chips": [
+    "Vasos e objetos soltos fora das sacadas",
+    "Toldos e antenas bem presos",
+    "Aparelhos externos de ar-condicionado fixos",
+    "Janelas e vidros bem fechados",
+    "Calhas e ralos desentupidos"
+   ],
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Depois da ventania",
+   "titulo": "Olha pra cima *com calma*",
+   "texto": "Passado o temporal, vale conferir a fachada: pastilha solta, reboco trincado, vedação aberta. Fachada limpa deixa o defeito à mostra. O drone da RJ VANT lava sem ninguém pendurado.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio está *pronto pro vento?*",
+   "acoes": [
+    ["Comenta", "qual item do checklist você esqueceu"],
+    ["Manda", "pro síndico do seu prédio"],
+    ["Segue", "pra ver o dado de amanhã"]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/At_Rio_de_Janeiro_2019_060.jpg/3840px-At_Rio_de_Janeiro_2019_060.jpg",
+    "credito": "Foto: Mike Peel (mikepeel.net) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "Aviso de vento de 100 km/h. O que no seu prédio pode cair? 🌬️\n\nNa semana das tempestades, o Inmet manteve aviso de perigo com rajadas de até 100 km/h previstas para o estado, e a Defesa Civil mandou 37 alertas severos a 34 municípios na quarta (16/12).\n\nVaso na sacada, toldo, antena e ar-condicionado externo são os primeiros a dar problema. Arrasta pro checklist de 5 itens e salva.\n\nQual desses você esqueceu no seu prédio? Manda pro síndico. Fonte: Diário do Rio (17/12/2026).",
+ "hashtags": ["riodejaneiro", "sindico", "condominio", "temporal", "noticiadodia"],
+ "musica": {
+  "clima": "tensa, marcante, virando leve no final",
+  "busca": ["dramatic", "storm", "cinematic"]
+ },
+ "fontes": [
+  "https://diariodorio.com/rio-de-janeiro/2026/12/17/temporal-provoca-morte-em-barra-do-pirai-alaga-bairros-do-rio-e-coloca-21-cidades-em-alerta.html"
+ ]
+}
