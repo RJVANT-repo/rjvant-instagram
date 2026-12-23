@@ -1,0 +1,94 @@
+{
+ "serie": "Bastidores do drone",
+ "pilar": "Bastidores da tecnologia",
+ "alvo_envio": "o síndico e o vizinho que tem medo de drone na janela",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Mito ou verdade: *drone na janela* grava o seu apartamento?",
+   "sub": "3 mitos de morador, respondidos.",
+   "botao": "Arrasta e confere",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Mito nº 1",
+   "titulo": "O drone *espia* a sala? Não",
+   "texto": "A câmera serve pra pilotar e fotografar a **fachada**. Nada do lado de dentro das janelas é gravado.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O que mais dá problema",
+   "titulo": "Morador *não sabia* do voo",
+   "numero": "1 semana",
+   "legenda": "de aviso prévio recomendado aos moradores",
+   "texto": "Segundo o SíndicoNet, é comum morador abrir a janela durante o voo, reclamar do barulho ou se preocupar com privacidade. Por isso a comunicação prévia é indispensável.",
+   "fonte": "SíndicoNet (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg/3840px-Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Mito nº 2",
+   "titulo": "Vai *molhar* a minha sala? Só se a janela estiver aberta",
+   "texto": "Com as janelas daquela face fechadas, a água não entra. É o aviso mais importante antes do dia da lavagem.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Facade_of_the_Rio_de_Janeiro_building.jpg/3840px-Facade_of_the_Rio_de_Janeiro_building.jpg",
+    "credito": "Foto: Apoptosical · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Mito nº 3",
+   "titulo": "O prédio *tem que parar*? Não",
+   "texto": "Só fica isolada a área embaixo da face que está sendo lavada. Portaria, garagem e moradores seguem a rotina. O piloto fica no chão e ninguém fica pendurado.",
+   "drone": "spray"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "O que o síndico *deve avisar*",
+   "chips": [
+    "Dia e horário do serviço",
+    "Que equipamento vai ser usado",
+    "Quem é o operador responsável",
+    "Pra quê é o serviço",
+    "Pedir pra fechar as janelas da face"
+   ],
+   "fonte": "Base: recomendações do SíndicoNet (29/05/2026)",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual dúvida *você tinha?*",
+   "acoes": [
+    ["Comenta", "o número do mito que mais te surpreendeu"],
+    ["Manda", "pro síndico do seu prédio"],
+    ["Segue", "pra ver o dado de amanhã"]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_Paoli_Building%2C_Rio_de_janeiro.jpg/3840px-De_Paoli_Building%2C_Rio_de_janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "Mito ou verdade: drone na janela grava o seu apartamento? 🚁\n\nNão. A câmera serve pra pilotar e fotografar a fachada, e nada do lado de dentro das janelas é gravado.\n\nO que mais dá dor de cabeça é o morador não saber do voo. O SíndicoNet recomenda avisar com pelo menos uma semana de antecedência (29/05/2026). Arrasta e salva a lista do que o síndico precisa comunicar.\n\nQual mito você achava que era verdade? Manda pro síndico do seu prédio.",
+ "hashtags": ["drone", "sindico", "condominio", "riodejaneiro", "bastidores"],
+ "musica": {
+  "clima": "curiosa, leve, tecnologia",
+  "busca": ["electronic upbeat", "curious", "tech"]
+ },
+ "fontes": [
+  "https://www.sindiconet.com.br/informese/drone-fachada-predio-manutencao-manutencao-predial",
+  "Site rjvant.com e llms.txt: fatos confirmados sobre o funcionamento do serviço"
+ ]
+}
