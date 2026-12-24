@@ -1,0 +1,128 @@
+{
+ "serie": "Guia do síndico",
+ "pilar": "Guia do síndico",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O erro de todo síndico ao *orçar a fachada*",
+   "sub": "Não é escolher o mais barato.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "O erro",
+   "titulo": "Comparar só o *preço*",
+   "texto": "Três orçamentos, três valores, e quase ninguém compara o que importa: **quem responde se alguém se machucar?** Em obra em altura, condomínio e síndico podem responder junto com a empresa.",
+   "fonte": "Jornal dos Condomínios, 30/11/2023",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Onde começa a regra",
+   "titulo": "Altura que já pede *cuidado*",
+   "numero": "2 m",
+   "legenda": "de diferença de nível com risco de queda",
+   "texto": "A NR-35, norma de trabalho em altura, vale a partir daí. Fachada passa disso em qualquer prédio.",
+   "fonte": "NR-35, Ministério do Trabalho e Emprego (texto de 2012, atualizada)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "kicker": "A virada",
+   "titulo": "Contratar não *tira* a sua conta",
+   "texto": "Mesmo terceirizando, o condomínio não se livra de tudo. Por isso o orçamento precisa mostrar quem é o responsável técnico e como o serviço é feito.",
+   "fonte": "Jornal dos Condomínios, 30/11/2023",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/At_Rio_de_Janeiro_2019_059.jpg/3840px-At_Rio_de_Janeiro_2019_059.jpg",
+    "credito": "Foto: Mike Peel (mikepeel.net) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Papel que vence",
+   "titulo": "Treinamento de quem sobe",
+   "numero": "2 anos",
+   "legenda": "é o prazo para reciclar o curso NR-35",
+   "texto": "Peça o certificado de cada trabalhador e confira a data. Vencido não vale.",
+   "fonte": "Jornal dos Condomínios, 30/11/2023",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_Paoli_Building%2C_Rio_de_janeiro.jpg/3840px-De_Paoli_Building%2C_Rio_de_janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "O que *pedir* no orçamento",
+   "chips": [
+    "ART ou RRT do responsável técnico",
+    "Certificado NR-35 válido de quem trabalha em altura",
+    "Apólice de seguro de responsabilidade civil",
+    "Método por escrito: como o risco de queda é afastado",
+    "Orçamento com base no memorial do prédio"
+   ],
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "A pergunta que muda tudo",
+   "titulo": "Tem alguém *pendurado?*",
+   "texto": "Corda e balancim exigem ensaio de ancoragem a cada 12 meses. Com drone pilotado do chão, ninguém trabalha pendurado na fachada. Faça as mesmas perguntas para qualquer método.",
+   "fonte": "Jornal dos Condomínios, 30/11/2023 (ensaio de ancoragem)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/At_Rio_de_Janeiro_2019_060.jpg/3840px-At_Rio_de_Janeiro_2019_060.jpg",
+    "credito": "Foto: Mike Peel (mikepeel.net) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual item você *nunca pediu?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o item que faltou no seu último orçamento"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Edificio-Avenida-Central_Rio-Brazil.jpg/3840px-Edificio-Avenida-Central_Rio-Brazil.jpg",
+    "credito": "Foto: Acediscovery · CC BY 4.0 · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "O erro de todo síndico ao orçar a fachada. 🏢\n\nÉ comparar só o preço. O orçamento também precisa mostrar quem é o responsável técnico, se o treinamento NR-35 está em dia e como o risco de queda é afastado.\n\nEm obra em altura, condomínio e síndico podem responder junto com a empresa. Arrasta pro checklist de 5 itens e salva.\n\nQual item você nunca pediu num orçamento? Manda pro síndico do seu prédio.\n\nFonte: Jornal dos Condomínios (30/11/2023) e NR-35.",
+ "hashtags": [
+  "sindico",
+  "condominio",
+  "fachada",
+  "predios",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "curiosa, leve, útil",
+  "busca": [
+   "lo-fi hip hop",
+   "chill beat",
+   "corporate light"
+  ]
+ },
+ "fontes": [
+  "https://condominiosc.com.br/os-colunistas/5332-a-seguranca-dos-trabalhos-em-altura-nos-condominios-uma-responsabilidade-compartilhada (30/11/2023)",
+  "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/arquivos/normas-regulamentadoras/NR35atualizada2023.pdf",
+  "https://www.sindiconet.com.br/informese/986/pintura-de-fachada (exigir ART/RRT; conferido via busca, página sem data)"
+ ]
+}
