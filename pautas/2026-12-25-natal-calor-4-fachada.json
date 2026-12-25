@@ -1,0 +1,159 @@
+{
+ "serie": "Notícia do dia",
+ "pilar": "Notícia do dia",
+ "alvo_envio": "o síndico e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "40 °C no Natal. A *fachada* do seu prédio também sente",
+   "sub": "O Rio entrou no Calor 4, nível que só tinha batido uma vez.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg/3840px-Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 45%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Notícia do dia",
+   "titulo": "O Rio entrou no *Calor 4*",
+   "numero": "2ª vez",
+   "legenda": "que a cidade chega ao nível 4 da escala de calor",
+   "texto": "A primeira foi em 17/02/2025. O nível 4 vale quando a sensação térmica fica entre 40 e 44 °C por pelo menos 3 dias seguidos.",
+   "fonte": "Exame (22/12/2026) e Diário do Rio (23/12/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg/3840px-Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "Semana de Natal",
+   "titulo": "A *máxima* sobe até o fim de semana",
+   "unidade": " °C",
+   "itens": [
+    {
+     "rotulo": "Ter 22/12",
+     "detalhe": "medido pelo Inmet",
+     "valor": 37.7
+    },
+    {
+     "rotulo": "Qua 23/12",
+     "detalhe": "previsão Climatempo",
+     "valor": 39
+    },
+    {
+     "rotulo": "Qui 24/12",
+     "detalhe": "previsão",
+     "valor": 40
+    },
+    {
+     "rotulo": "Sex 25/12 · Natal",
+     "detalhe": "previsão",
+     "valor": 40,
+     "destaque": true
+    },
+    {
+     "rotulo": "Sáb 26/12",
+     "detalhe": "previsão Climatempo",
+     "valor": 41
+    }
+   ],
+   "fonte": "Inmet e Climatempo, via Diário do Rio (23/12/2026); Alerta Rio via Exame (22/12/2026)"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "O que muda no prédio",
+   "titulo": "A parede *dilata* no calor",
+   "texto": "Todo material cresce quando esquenta e encolhe quando esfria. Na fachada de cerâmica, esse vaivém trabalha rejunte e junta entre as peças todos os dias.",
+   "fonte": "Paes e Carasek, revista Ambiente Construído (aceito em 26/12/2001)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Teste de laboratório",
+   "titulo": "Parede *esquentada* de propósito",
+   "numero": "60 a 70 °C",
+   "legenda": "20 ciclos de aquecer e esfriar em painéis de cerâmica",
+   "texto": "O estudo concluiu que o tipo de rejunte e a largura da junta mudam o desempenho do revestimento.",
+   "fonte": "Paes e Carasek, revista Ambiente Construído (aceito em 26/12/2001)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "O que *olhar* depois do calor",
+   "chips": [
+    "Trinca nova no revestimento ou na pintura",
+    "Rejunte ou selante esfarelando entre as peças",
+    "Peça cerâmica estufada ou com cara de solta",
+    "Mancha de umidade embaixo de uma trinca",
+    "Peça solta: isole a calçada e chame o responsável técnico"
+   ],
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Sem ninguém pendurado",
+   "titulo": "Olhar de perto *não* é subir",
+   "texto": "O drone pilotado do chão limpa a fachada sem ninguém trabalhando pendurado. Para trinca e peça solta, quem avalia o risco é o responsável técnico do prédio.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg/3840px-Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg",
+    "credito": "Foto: Gian Cornachini · CC BY 2.0 · Wikimedia Commons",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio já *olhou pra fachada* neste calor?",
+   "acoes": [
+    [
+     "Comenta",
+     "a temperatura aí no seu bairro"
+    ],
+    [
+     "Manda",
+     "pro síndico e pro grupo do condomínio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Edificio-Avenida-Central_Rio-Brazil.jpg/3840px-Edificio-Avenida-Central_Rio-Brazil.jpg",
+    "credito": "Foto: Acediscovery · CC BY 4.0 · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "40 °C no Natal. A fachada do seu prédio também sente. 🌡️\n\nO Rio entrou no Calor 4 na terça (22/12), só a segunda vez que a cidade chega a esse nível. A previsão é de cerca de 40 °C hoje e até 41 °C no sábado.\n\nTodo material dilata no calor e encolhe quando esfria. Em fachada de cerâmica, quem trabalha nesse vaivém é o rejunte e a junta entre as peças.\n\nArrasta pro checklist de 5 itens e salva.\n\nQuantos graus aí no seu bairro? Manda pro síndico e pro grupo do condomínio.\n\nFontes: Exame (22/12/2026), Diário do Rio (23/12/2026) e Paes e Carasek, Ambiente Construído.",
+ "hashtags": [
+  "riodejaneiro",
+  "calor",
+  "fachada",
+  "condominio",
+  "sindico"
+ ],
+ "musica": {
+  "clima": "verão, quente, ritmo médio",
+  "busca": [
+   "summer vibes",
+   "bossa nova",
+   "tropical house"
+  ]
+ },
+ "fontes": [
+  "https://exame.com/brasil/rio-entra-em-alerta-de-calor-extremo-e-deve-registrar-40c-durante-o-natal/ (22/12/2026)",
+  "https://diariodorio.com/rio-de-janeiro/2026/12/23/onda-de-calor-deve-durar-ate-o-reveillon-no-rio-com-previsao-de-41-c-no-sabado.html (23/12/2026)",
+  "https://seer.ufrgs.br/ambienteconstruido/article/download/3421/1837/0 (Paes e Carasek, Desempenho das argamassas de rejuntamento no sistema de revestimento cerâmico)"
+ ]
+}
