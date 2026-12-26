@@ -1,0 +1,80 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Prédios históricos do Rio (dados)",
+ "alvo_envio": "o amigo que ama o Centro histórico do Rio e o síndico de prédio antigo",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Um prédio do Rio tem *ouro de 23 quilates* na fachada",
+   "sub": "E foi erguido em 4 anos e meio.",
+   "foto": {"commons": "File:Fachada do Teatro Municipal, Acervo do Instituto Moreira Salles.jpg", "posicao": "center 45%"}
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Rio em Dados · Theatro Municipal",
+   "titulo": "Do primeiro tijolo à *estreia*",
+   "numero": "4,5 anos",
+   "legenda": "obras de jan/1905 a jul/1909",
+   "texto": "Foram *280 operários* em dois turnos. A inauguração foi em 14 de julho de 1909.",
+   "fonte": "Wikipédia, Theatro Municipal do Rio de Janeiro, e Governo do RJ (consultados em 26/12/2026)",
+   "foto": {"commons": "File:Brazil-00993 - Theatre Detail (48985050992).jpg", "posicao": "center 40%"}
+  },
+  {
+   "tipo": "foto",
+   "titulo": "O Rio *copiou* a Ópera de Paris",
+   "texto": "O concurso de projetos deu empate. A solução foi fundir os dois vencedores, os dois inspirados na Ópera Garnier, de Paris.",
+   "fonte": "Wikipédia e Governo do RJ (consultados em 26/12/2026)",
+   "foto": {"commons": "File:Fachada do Theatro Municipal do Rio de Janeiro.JPG", "posicao": "center 50%"}
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A virada",
+   "titulo": "O brilho dourado não é *tinta*",
+   "numero": "23 quilates",
+   "legenda": "folhas de ouro na fachada e nas cúpulas",
+   "texto": "No restauro, o teatro reabriu em *27/05/2010* com a fachada e a cobertura refeitas no estilo original.",
+   "fonte": "Wikipédia, Theatro Municipal do Rio de Janeiro (consultada em 26/12/2026)",
+   "foto": {"commons": "File:Brazil-00994 - Theatre Detail (48984861546).jpg", "posicao": "center 35%"}
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Por dentro, *mais ouro ainda*",
+   "texto": "A ornamentação dourada usa folha de ouro de 23 quilates. Tem até uma águia dourada no alto da cobertura.",
+   "fonte": "Governo do RJ e Wikipédia (consultados em 26/12/2026)",
+   "foto": {"commons": "File:Lampadário do Teatro Municipal 1.jpg", "posicao": "center 40%"}
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O que ninguém vê",
+   "numero": "1.600",
+   "legenda": "estacas de madeira nas fundações",
+   "texto": "Debaixo de toda essa pedra e ouro, o teatro se apoia em *madeira cravada* no chão do Centro.",
+   "fonte": "Wikipédia, Theatro Municipal do Rio de Janeiro (consultada em 26/12/2026)",
+   "foto": {"commons": "File:Fachada theatro.jpg", "posicao": "center 50%"}
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E a fachada do seu prédio?",
+   "titulo": "Fachada de *117 anos* pede cuidado",
+   "texto": "Prédio antigo nem sempre aguenta o mesmo tratamento de um novo. Por isso o primeiro passo é **olhar a fachada de perto**. Na RJ VANT, a limpeza é feita com drone pilotado do chão, sem ninguém pendurado.",
+   "foto": {"commons": "File:Brazil-00993 - Theatre Detail (48985050992).jpg", "posicao": "center 75%"}
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual prédio histórico do Rio você *mais ama?*",
+   "acoes": [
+    ["Comenta", "o prédio e o bairro"],
+    ["Manda", "pro amigo que ama o Centro do Rio"],
+    ["Segue", "pra ver o dado de amanhã"]
+   ],
+   "foto": {"commons": "File:Fachada do Teatro Municipal, Acervo do Instituto Moreira Salles.jpg", "posicao": "center 55%"}
+  }
+ ],
+ "legenda": "Um prédio do Rio tem ouro de 23 quilates na fachada. 🏛️\n\nÉ o Theatro Municipal, no Centro: obras de janeiro de 1905 a julho de 1909, com 280 operários em dois turnos. Foi inspirado na Ópera Garnier, de Paris, e reaberto em 2010 depois de um restauro que refez a fachada e a cobertura no estilo original.\n\nArrasta pra ver os números que quase ninguém conhece.\n\nE aí, qual prédio histórico do Rio você mais ama? Manda pro amigo que adora o Centro.\n\nFontes: Wikipédia e Governo do Estado do RJ (consultados em 26/12/2026).",
+ "hashtags": ["riodejaneiro", "theatromunicipal", "patrimonio", "curiosidades", "rioemdados"],
+ "musica": {"clima": "clássica com toque moderno, elegante, ritmo médio", "busca": ["classical", "orchestral", "bossa nova"]},
+ "fontes": [
+  "https://pt.wikipedia.org/wiki/Theatro_Municipal_do_Rio_de_Janeiro (consultada em 26/12/2026)",
+  "https://cultura.rj.gov.br/theatro-municipal/ (consultada em 26/12/2026)"
+ ]
+}
