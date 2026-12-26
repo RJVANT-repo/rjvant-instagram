@@ -113,9 +113,25 @@ def baixar(url):
 def foto_commons(nome):
     nome = nome if nome.startswith("File:") else "File:" + nome
     q = urllib.parse.urlencode({"action": "query", "titles": nome, "prop": "imageinfo", "format": "json",
-                                "iiprop": "url|extmetadata", "iiurlwidth": "2400"})
+                                "iiprop": "url|extmetadata", "iiurlwidth": "1920"})
     req = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + q, headers={"User-Agent": UA})
-    pagina = next(iter(json.load(urllib.request.urlopen(req, timeout=30))["query"]["pages"].values()))
+    import time
+    meta_cache = CACHE_FOTOS / "meta-commons.json"
+    try:
+        guardado = json.loads(meta_cache.read_text())
+    except Exception:
+        guardado = {}
+    if nome in guardado:
+        return Path(guardado[nome][0]), guardado[nome][1]
+    for tentativa in range(8):
+        try:
+            dados = json.load(urllib.request.urlopen(req, timeout=30))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or tentativa == 7:
+                raise
+            time.sleep(20 * (tentativa + 1))
+    pagina = next(iter(dados["query"]["pages"].values()))
     if "imageinfo" not in pagina:
         raise SystemExit(f"Foto não encontrada na Commons: {nome}")
     info = pagina["imageinfo"][0]
@@ -125,7 +141,11 @@ def foto_commons(nome):
     l = lic.lower()
     if not any(k in l for k in LICENCAS_OK) or any(k in l.replace("by-sa", "") for k in LICENCAS_NAO):
         raise SystemExit(f"Licença não serve para uso comercial: {nome} ({lic})")
-    return baixar(info["thumburl"]), f"Foto: {autor or 'autor na Commons'} · {lic} · Wikimedia Commons"
+    caminho, credito = baixar(info["thumburl"]), f"Foto: {autor or 'autor na Commons'} · {lic} · Wikimedia Commons"
+    guardado[nome] = [str(caminho), credito]
+    CACHE_FOTOS.mkdir(exist_ok=True)
+    meta_cache.write_text(json.dumps(guardado))
+    return caminho, credito
 
 
 def resolver_foto(f, creditos):
