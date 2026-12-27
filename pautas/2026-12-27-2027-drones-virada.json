@@ -1,0 +1,145 @@
+{
+ "serie": "Drones pelo mundo",
+ "pilar": "Drones pelo mundo",
+ "alvo_envio": "o amigo que vai pra Copacabana na virada e curte tecnologia",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Como *2.027 drones* voam juntos sem bater um no outro?",
+   "sub": "É o show da virada em Copacabana: 62% mais drones que no ano passado.",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Réveillon 2026/27",
+   "titulo": "Drones no céu de *Copacabana*",
+   "numero": "2.027",
+   "legenda": "drones em um show de cerca de 10 minutos",
+   "texto": "As figuras terão 120 m de altura por 350 m de largura. Segundo os organizadores, será o maior show de drones já feito na América Latina.",
+   "fonte": "Diário do Rio (22/12/2026) e Correio da Manhã (23/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "O salto em um ano",
+   "titulo": "*62% mais* drones em um ano",
+   "unidade": "",
+   "itens": [
+    {
+     "rotulo": "Virada anterior",
+     "detalhe": "Copacabana · 2025/26",
+     "valor": 1250,
+     "rotulo_valor": "1.250"
+    },
+    {
+     "rotulo": "Show em Cotia (SP)",
+     "detalhe": "previsto para dez/2026",
+     "valor": 1800,
+     "rotulo_valor": "1.800"
+    },
+    {
+     "rotulo": "Virada 2026/27",
+     "detalhe": "Copacabana · 1º/01/2027",
+     "valor": 2027,
+     "rotulo_valor": "2.027",
+     "destaque": true
+    }
+   ],
+   "fonte": "Diário do Rio (22/12/2026) e Correio da Manhã (23/12/2026). A CNN Brasil citou 1.200 drones em 2025/26"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Resposta nº 1",
+   "titulo": "O desenho é *calculado antes*",
+   "texto": "Ninguém pilota 2.027 drones no joystick. Um software transforma a imagem em um **caminho para cada drone**, com distância segura e sem cruzamento, e envia tudo antes da decolagem.",
+   "fonte": "Documentação da Verge Aero (fabricante de sistemas de show de drones)",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Resposta nº 2",
+   "titulo": "GPS com *correção*",
+   "texto": "Uma base no chão corrige o sinal e leva o erro de **vários metros para poucos centímetros**. O horário do GPS também faz todos começarem juntos.",
+   "fonte": "Documentação da Verge Aero",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Na virada",
+   "titulo": "O que vai rolar *no céu*",
+   "chips": [
+    "Antes da meia-noite: show inspirado em Harry Potter",
+    "Fogos: 12 minutos, de 19 balsas",
+    "Madrugada de 1º/01: os 2.027 drones"
+   ],
+   "texto": "Os drones entram no intervalo entre Xande de Pilares e Revelação e o show de Pedro Sampaio.",
+   "fonte": "Diário do Rio (22/12/2026) e Correio da Manhã (23/12/2026)",
+   "drone": "spray"
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Mesmo céu, *outro trabalho*",
+   "texto": "No show, o drone leva luz e desenha no ar. Na fachada, ele pode levar água e **lavar com o piloto no chão**, sem ninguém pendurado.",
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Você vai ver os drones *ao vivo?*",
+   "acoes": [
+    [
+     "Comenta",
+     "onde você vai ver a virada"
+    ],
+    [
+     "Manda",
+     "pro amigo que vai pra Copacabana"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/3383/3330037332_a15d7b4e60_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "Como 2.027 drones voam juntos sem bater um no outro? 🚁\n\nA virada de 2026 para 2027 em Copacabana vai ter 2.027 drones, 62% a mais que na anterior. Segundo os organizadores, é o maior show de drones já feito na América Latina.\n\nO segredo: o desenho é calculado antes, cada drone recebe o seu caminho e o GPS com correção mantém todo mundo no lugar, com erro de centímetros.\n\nArrasta pra ver os números e o que rola no céu da virada.\n\nVai ver ao vivo? Conta nos comentários e manda pro amigo que vai pra Copacabana.\n\nFontes: Diário do Rio (22/12/2026), Correio da Manhã (23/12/2026), documentação da Verge Aero.",
+ "hashtags": [
+  "drones",
+  "reveillon",
+  "riodejaneiro",
+  "tecnologia",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "eletrônica animada, espetáculo, contagem regressiva",
+  "busca": [
+   "electronic epic",
+   "new year countdown",
+   "tech house"
+  ]
+ },
+ "fontes": [
+  "https://diariodorio.com/agenda/2026/12/22/reveillon-de-copacabana-tera-2-027-drones-no-maior-espetaculo-do-tipo-da-america-latina.html (Diário do Rio, 22/12/2026: 2.027 drones, +777, +62%, 1.250 na virada anterior, 10 min, 120 m x 350 m, 'segundo os organizadores' maior da América Latina)",
+  "https://www.correiodamanha.com.br/rio-de-janeiro/2026/12/345822-reveillon-2027-tera-show-recorde-de-drones.html (Correio da Manhã, 23/12/2026: 2.027 drones, 1.800 em Cotia, 1.250 no ano passado, operação da Flyworks)",
+  "https://docs.verge.aero/drone-show-technology/how-drone-shows-work-an-overview (Verge Aero: trajetórias calculadas antes, RTK de vários metros para poucos centímetros, sincronia por horário do GPS)",
+  "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rosto-humano-de-drones-vai-falar-com-as-pessoas-durante-reveillon-no-rio/ (CNN Brasil, 30/12/2025: 1.200 drones na virada anterior; divergência com 1.250)"
+ ]
+}
