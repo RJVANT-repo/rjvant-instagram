@@ -1,0 +1,77 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Prédios do Rio (dados)",
+ "alvo_envio": "o carioca que passa todo dia pelo Centro e nunca entrou na Catedral",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "A catedral do Rio *não parece uma catedral*",
+   "sub": "E cabe 20 mil pessoas em pé.",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Catedral_Metropolitana_do_Rio_de_Janeiro_%283200612646%29.jpg", "credito": "Foto: Cyro A. Silva · CC BY 2.0 · Wikimedia Commons / Flickr", "posicao": "center 40%"}
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Rio em Dados · Catedral Metropolitana",
+   "titulo": "Um cone *gigante* no Centro",
+   "numero": "20 mil",
+   "legenda": "pessoas em pé (5 mil sentadas)",
+   "texto": "São *8.000 m²* por dentro, no Centro do Rio.",
+   "fonte": "Riotur e Wikipedia, Rio de Janeiro Cathedral (consultados em 28/12/2026)",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Catedral_Metropolitana_do_Rio_de_Janeiro_%283200612646%29.jpg", "credito": "Foto: Cyro A. Silva · CC BY 2.0 · Wikimedia Commons / Flickr", "posicao": "center 70%"}
+  },
+  {
+   "tipo": "barras",
+   "kicker": "Em metros",
+   "titulo": "As medidas do *cone*",
+   "unidade": " m",
+   "itens": [
+    {"rotulo": "Diâmetro por fora", "detalhe": "base do cone", "valor": 106, "destaque": true},
+    {"rotulo": "Diâmetro por dentro", "detalhe": "o salão", "valor": 96},
+    {"rotulo": "Altura por fora", "detalhe": "até o topo", "valor": 75},
+    {"rotulo": "Altura por dentro", "detalhe": "do chão ao teto", "valor": 64}
+   ],
+   "fonte": "Riotur e Wikipedia, Rio de Janeiro Cathedral (consultados em 28/12/2026)"
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Os vitrais sobem *64 metros*",
+   "texto": "São 4 vitrais retos que sobem 64 metros, do chão ao teto. É isso que pinta o salão de cor.",
+   "fonte": "Wikipedia, Rio de Janeiro Cathedral (consultada em 28/12/2026)",
+   "foto": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Rio_de_janeiro_cathedral_sao_sebastiao_2010.JPG/1920px-Rio_de_janeiro_cathedral_sao_sebastiao_2010.JPG", "credito": "Foto: chensiyuan · CC BY-SA · Wikimedia Commons", "posicao": "center 45%"}
+  },
+  {
+   "tipo": "dado",
+   "kicker": "A virada",
+   "titulo": "Foi feita em *15 anos*",
+   "numero": "1964 a 1979",
+   "legenda": "do início das obras ao fim",
+   "texto": "O projeto é de *Edgar Fonseca*, inspirado nas pirâmides maias.",
+   "fonte": "Wikipedia, Rio de Janeiro Cathedral, e Riotur (consultados em 28/12/2026)",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Catedral_Metropolitana_do_Rio_de_Janeiro_%283200612646%29.jpg", "credito": "Foto: Cyro A. Silva · CC BY 2.0 · Wikimedia Commons / Flickr", "posicao": "center 55%"}
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E a fachada do seu prédio?",
+   "titulo": "Fachada de *47 anos* pede olho de perto",
+   "texto": "A catedral está pronta desde 1979. Prédio com décadas de chuva, sol e poluição merece **uma inspeção da fachada**. Na RJ VANT, a limpeza é feita com drone pilotado do chão, sem ninguém pendurado.",
+   "foto": {"url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Catedral_Metropolitana_do_Rio_de_Janeiro_%283200612646%29.jpg", "credito": "Foto: Cyro A. Silva · CC BY 2.0 · Wikimedia Commons / Flickr", "posicao": "center 20%"}
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Você já entrou na *Catedral do Rio?*",
+   "acoes": [
+    ["Comenta", "o que achou lá dentro"],
+    ["Manda", "pro amigo que passa por ali todo dia"],
+    ["Segue", "pra ver o dado de amanhã"]
+   ],
+   "foto": {"url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Rio_de_janeiro_cathedral_sao_sebastiao_2010.JPG/1920px-Rio_de_janeiro_cathedral_sao_sebastiao_2010.JPG", "credito": "Foto: chensiyuan · CC BY-SA · Wikimedia Commons", "posicao": "center 30%"}
+  }
+ ],
+ "legenda": "A catedral do Rio não parece uma catedral. ⛪\n\nÉ um cone no Centro: 75 metros de altura, 106 de diâmetro por fora e espaço para 20 mil pessoas em pé. Foi construída entre 1964 e 1979, com projeto inspirado nas pirâmides maias.\n\nArrasta pra ver as medidas e os vitrais de 64 metros.\n\nE aí, você já entrou na Catedral do Rio? Manda pro amigo que passa por ali todo dia.\n\nFontes: Riotur e Wikipedia (consultados em 28/12/2026).",
+ "hashtags": ["riodejaneiro", "catedraldorio", "arquitetura", "curiosidades", "rioemdados"],
+ "musica": {"clima": "curiosidade, urbana, beat leve", "busca": ["lo-fi", "city", "bossa nova"]},
+ "fontes": [
+  "https://riotur.rio/?p=44825 (consultada em 28/12/2026)",
+  "https://en.wikipedia.org/wiki/Rio_de_Janeiro_Cathedral (consultada em 28/12/2026)"
+ ]
+}
