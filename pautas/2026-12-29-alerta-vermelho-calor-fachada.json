@@ -1,0 +1,133 @@
+{
+ "serie": "Notícia do dia",
+ "pilar": "Notícia do dia",
+ "alvo_envio": "o síndico e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "43 °C na quarta. Quem *trabalha na fachada* do seu prédio?",
+   "sub": "Alerta vermelho do Inmet. Todo síndico devia fazer essa pergunta.",
+   "foto": {
+    "url": "https://live.staticflickr.com/164/387635561_485199e775_b.jpg",
+    "credito": "Foto: diogo86 · CC BY 2.0 · Flickr",
+    "posicao": "center 45%"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Notícia do dia · Calor",
+   "titulo": "Alerta *vermelho*, o nível máximo",
+   "numero": "43 °C",
+   "legenda": "máxima prevista para o Rio na quarta (30/12)",
+   "texto": "O alerta vermelho do Inmet cobre todos os municípios do estado do Rio e foi prorrogado até as *23h59 de hoje* (29/12).",
+   "fonte": "Inmet, via ND Mais (28/12/2026) e Metrópoles (29/12/2026)",
+   "foto": {
+    "url": "https://live.staticflickr.com/2624/4098904555_20ecc14f71_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "barras",
+   "kicker": "Previsão do Inmet para o Rio",
+   "titulo": "Três dias *no limite*",
+   "unidade": " °C",
+   "itens": [
+    {
+     "rotulo": "Ter 29/12",
+     "detalhe": "hoje",
+     "valor": 39
+    },
+    {
+     "rotulo": "Qua 30/12",
+     "detalhe": "maior máxima da semana",
+     "valor": 43,
+     "destaque": true
+    },
+    {
+     "rotulo": "Qui 31/12",
+     "detalhe": "véspera de Ano-Novo",
+     "valor": 42
+    }
+   ],
+   "fonte": "Inmet, via ND Mais (28/12/2026) e Metrópoles (29/12/2026)"
+  },
+  {
+   "tipo": "foto",
+   "titulo": "Evite o sol das *10h às 16h*",
+   "texto": "É a principal recomendação em calor extremo. Quem trabalha ao ar livre está entre os grupos de maior risco.",
+   "fonte": "Nota Técnica 001/2024 (Calor), Secretaria de Saúde do ES, consultada em 29/12/2026",
+   "foto": {
+    "url": "https://live.staticflickr.com/4112/4977345833_79ba5526a0_b.jpg",
+    "credito": "Foto: c.bodin · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Guia do síndico",
+   "titulo": "3 perguntas pra *empresa da fachada*",
+   "texto": "**1.** Em que horário a equipe trabalha?\n**2.** Tem pausa, água e sombra?\n**3.** Dá pra adiar a parte pesada para um dia mais ameno?",
+   "foto": {
+    "url": "https://live.staticflickr.com/3427/3261881406_f33ea333d0_b.jpg",
+    "credito": "Foto: Marco Gomes · CC BY 2.0 · Flickr",
+    "posicao": "center 50%"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Onde o drone entra",
+   "titulo": "Sem ninguém *pendurado no sol*",
+   "texto": "Na RJ VANT, a limpeza da fachada é feita com drone pilotado do chão. A gente avalia o seu prédio antes de dizer se o serviço serve para ele.",
+   "foto": {
+    "url": "https://live.staticflickr.com/2769/4099637820_ece5b095d3_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 45%"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio já *adiou serviço* por causa do calor?",
+   "acoes": [
+    [
+     "Comenta",
+     "o que o seu condomínio faz no calor"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/3383/3330037332_a15d7b4e60_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr",
+    "posicao": "center 40%"
+   }
+  }
+ ],
+ "legenda": "43 °C na quarta. Quem trabalha na fachada do seu prédio? 🌡️\n\nO Inmet prorrogou o alerta vermelho de calor, o nível máximo, até as 23h59 de hoje (29/12). A previsão para o Rio é de 39 °C hoje, 43 °C na quarta e 42 °C na virada.\n\nA recomendação em calor extremo é evitar o sol entre 10h e 16h, e quem trabalha ao ar livre é grupo de maior risco. Arrasta pra ver 3 perguntas que o síndico pode fazer antes de qualquer serviço de fachada.\n\nSeu condomínio já adiou algum serviço por causa do calor? Manda pro síndico do seu prédio.\n\nFontes: Inmet via ND Mais (28/12/2026) e Metrópoles (29/12/2026); Nota Técnica 001/2024 da Secretaria de Saúde do ES.",
+ "hashtags": [
+  "riodejaneiro",
+  "ondadecalor",
+  "condominio",
+  "sindico",
+  "fachada"
+ ],
+ "musica": {
+  "clima": "urgente, calor, ritmo médio",
+  "busca": [
+   "summer heat",
+   "city beat",
+   "bossa nova"
+  ]
+ },
+ "fontes": [
+  "https://ndmais.com.br/tempo/ate-quando-vai-a-onda-de-calor-no-brasil-dezembro-2026/ (consultada em 29/12/2026)",
+  "https://www.metropoles.com/brasil/onda-de-calor-intenso-permanece-ate-a-virada-do-ano-veja-regioes-afetadas (consultada em 29/12/2026)",
+  "https://saude.es.gov.br/Media/sesa/CEREST/Nota_Técnica_nº0012024_-_Calor.pdf (consultada em 29/12/2026)"
+ ]
+}
