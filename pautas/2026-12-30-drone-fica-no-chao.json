@@ -1,0 +1,137 @@
+{
+ "serie": "Bastidores do drone",
+ "pilar": "Bastidores da tecnologia",
+ "alvo_envio": "o síndico e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "4 motivos para o *drone de lavar prédio* ficar no chão",
+   "sub": "E por que ouvir um \"hoje não\" é bom sinal.",
+   "botao": "Arrasta e confere",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg/3840px-Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg",
+    "credito": "Foto: Gian Cornachini · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Motivo nº 1",
+   "titulo": "Vento forte e *rajada*",
+   "texto": "Com chuva, vento forte ou rajadas, o equipamento pode perder o controle, bater na fachada e cair. **Empresa séria desmarca** e remarca.",
+   "fonte": "SíndicoNet, guia de manutenção predial (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Motivo nº 2",
+   "titulo": "Perto de *aeroporto*, ele nem decola",
+   "texto": "Perto de aeroportos, áreas militares e zonas de segurança, **o sistema bloqueia o voo**. O Rio tem o Santos Dumont colado no Centro. Antes de fechar, a empresa confere se o seu prédio está em área restrita.",
+   "fonte": "SíndicoNet, guia de manutenção predial (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg/3840px-Rio_skyline_and_Cristo_Redentor_from_Sugarloaf_Mountain%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Motivo nº 3",
+   "titulo": "Prédio *colado* no outro",
+   "texto": "A operação pede uma **área de recuo considerável** em volta. Em prédios muito próximos, o voo pode ser inviável ou arriscado. Nesse caso, a resposta honesta é outro método.",
+   "fonte": "SíndicoNet, guia de manutenção predial (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_Paoli_Building%2C_Rio_de_janeiro.jpg/3840px-De_Paoli_Building%2C_Rio_de_janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Motivo nº 4",
+   "titulo": "Sem *papel em dia*, não voa",
+   "chips": [
+    "Piloto habilitado",
+    "Aeronave certificada na ANAC e na Anatel",
+    "Autorização de voo",
+    "Seguro do equipamento"
+   ],
+   "texto": "Para voo comercial, é o que o guia do SíndicoNet lista como necessário.",
+   "fonte": "SíndicoNet (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Por que tanto cuidado",
+   "titulo": "Pouco peso, *muita altura*",
+   "numero": "2 x 2 cm",
+   "legenda": "é a pastilha que cai de 100 metros",
+   "texto": "Segundo o SíndicoNet, ela pode quebrar o vidro de um carro. Por isso se isola a área embaixo e se avisa os moradores com *1 semana* de antecedência.",
+   "fonte": "SíndicoNet, guia de manutenção predial (29/05/2026)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg/3840px-Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Guia do síndico",
+   "titulo": "4 perguntas *antes de contratar*",
+   "chips": [
+    "Com que vento ou chuva vocês cancelam?",
+    "Meu prédio está em área restrita?",
+    "Tem recuo para o voo?",
+    "Piloto, aeronave, autorização e seguro: posso ver?"
+   ],
+   "texto": "Quem responde sem rodeio já mostra como trabalha. Salva pra levar na reunião.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Qual desses motivos você *não sabia?*",
+   "acoes": [
+    [
+     "Comenta",
+     "o número do motivo"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://live.staticflickr.com/3383/3330037332_a15d7b4e60_b.jpg",
+    "credito": "Foto: Rodrigo_Soldon · CC BY 2.0 · Flickr"
+   }
+  }
+ ],
+ "legenda": "4 motivos para o drone de lavar prédio ficar no chão. 🚁\n\nVento forte, aeroporto por perto, prédio colado no outro e falta de papel em dia. Em qualquer um deles, a resposta certa de quem trabalha direito é \"hoje não\".\n\nNo último slide, 4 perguntas pra levar na reunião do condomínio.\n\nArrasta e comenta o número do motivo que você não sabia. Manda pro síndico do seu prédio.\n\nFonte: SíndicoNet, guia de manutenção predial (29/05/2026).",
+ "hashtags": [
+  "drone",
+  "limpezadefachada",
+  "riodejaneiro",
+  "sindico",
+  "bastidores"
+ ],
+ "musica": {
+  "clima": "tecnologia, curiosidade, ritmo médio",
+  "busca": [
+   "electronic upbeat",
+   "lo-fi beat",
+   "tech house"
+  ]
+ },
+ "fontes": [
+  "https://www.sindiconet.com.br/guias/manutencao-preventiva-o-seu-condominio-faz-manutencao-manutencao-predial/drone-fachada-predio-manutencao-manutencao-predial (publicado em 29/05/2026, consultado em 30/12/2026)"
+ ]
+}
