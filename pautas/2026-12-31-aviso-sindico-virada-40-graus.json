@@ -1,0 +1,105 @@
+{
+ "serie": "Guia do síndico",
+ "pilar": "Guia do síndico",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O aviso que todo síndico deveria colar *hoje* no elevador",
+   "sub": "Virada do ano com o Rio a 40 °C.",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg/3840px-Rio_de_Janeiro%2C_RJ_%2835138920223%29.jpg",
+    "credito": "Foto: Gian Cornachini · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Notícia do dia",
+   "titulo": "O calor da *virada*",
+   "numero": "40 °C",
+   "legenda": "é a máxima prevista para o Rio hoje, 31/12",
+   "texto": "Sol e tempo firme, com umidade perto de 30% à tarde. Amanhã baixa para 36 °C, com pancadas.",
+   "fonte": "Climatempo, via Super Rádio Tupi, 28/12/2026",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Apartment_building_facade_with_window_air_conditioners_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Aviso 1",
+   "titulo": "Fogos da *varanda*? Confira antes",
+   "texto": "Soltar fogos em lugar fechado, e da sacada também, é proibido na maioria das convenções e dos regimentos internos. Quando sai da varanda, o risco é do próprio apartamento e dos vizinhos.",
+   "fonte": "SíndicoNet, atualizado em 30/12/2021 (Arcon Condomínios)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "A virada",
+   "titulo": "Quem *responde* se der ruim",
+   "texto": "Se a convenção proíbe, a regra vale. O dono do imóvel pode ser punido **na esfera civil e criminal** por danos ou acidentes. Vale ler o regimento hoje, não depois.",
+   "fonte": "SíndicoNet, atualizado em 30/12/2021",
+   "drone": "lateral"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Aviso 2",
+   "titulo": "Recolha o que está *solto*",
+   "texto": "Vaso, cadeira, caixa e enfeite na varanda ficam perto da borda em dia de festa. Recolher antes é de graça. Recolher depois da queda, não. (Boa prática, sem número.)",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Modernist_concrete_facade_in_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "O aviso do *elevador*",
+   "chips": [
+    "Fogos só se a convenção permitir. Na dúvida, não solte",
+    "Nada solto na varanda ou perto da borda",
+    "Lista de convidados na portaria, com nome completo",
+    "Muito calor: água para quem trabalha no prédio",
+    "Dúvida? Fale com o síndico antes, não depois"
+   ],
+   "fonte": "SíndicoNet (lista de convidados e fogos); demais itens são boa prática"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Para 2027",
+   "titulo": "Comece o ano pela *fachada*",
+   "texto": "Pôr a fachada na pauta da primeira assembleia é o jeito de não deixar para depois. E pergunte a qualquer empresa quem sobe e como o risco de queda é afastado.",
+   "drone": "lateral",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Edificio-Avenida-Central_Rio-Brazil.jpg/3840px-Edificio-Avenida-Central_Rio-Brazil.jpg",
+    "credito": "Foto: Acediscovery · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu prédio já tem *esse aviso?*",
+   "acoes": [
+    ["Comenta", "o que o seu síndico já avisou hoje"],
+    ["Manda", "pro síndico do seu prédio"],
+    ["Segue", "pra ver o dado de 2027"]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg/3840px-Facade_of_a_tower_block_in_downtown_Rio_de_Janeiro%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "O aviso que todo síndico deveria colar hoje no elevador. 🎆\n\nO Rio deve chegar a 40 °C hoje, segundo a Climatempo. Virada de ano, prédio cheio e calor forte pedem 5 avisos curtos.\n\nFogos da varanda costumam ser proibidos pela convenção, e o dono do imóvel pode responder na esfera civil e criminal. Recolha o que está solto e deixe a lista de convidados na portaria.\n\nArrasta pro aviso pronto e salva.\n\nSeu prédio já avisou os moradores? Manda pro síndico do seu prédio. Feliz 2027!\n\nFontes: Super Rádio Tupi (28/12/2026, Climatempo) e SíndicoNet.",
+ "hashtags": ["sindico", "condominio", "reveillon", "rioemdados"],
+ "musica": {
+  "clima": "festiva, leve, virada de ano",
+  "busca": ["new year countdown", "samba reveillon", "upbeat summer"]
+ },
+ "fontes": [
+  "https://www.tupi.fm/rio/rio-pode-chegar-a-40c-no-reveillon-veja-a-previsao-para-os-ultimos-dias-de-2026/ (28/12/2026; página do Climatempo e do Alerta Rio não abertas)",
+  "https://www.sindiconet.com.br/informese/fogos-de-artificio-noticias-seguranca (publicado em 31/12/2018, atualizado em 30/12/2021)"
+ ]
+}
