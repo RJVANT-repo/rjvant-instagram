@@ -1,0 +1,111 @@
+{
+ "serie": "Notícia do dia",
+ "pilar": "Notícia do dia",
+ "alvo_envio": "o síndico do prédio e o grupo do condomínio",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "Todo condomínio vai emitir *nota fiscal* em 2027?",
+   "sub": "Notícia do dia · 1º de janeiro de 2027",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_Paoli_Building%2C_Rio_de_janeiro.jpg/3840px-De_Paoli_Building%2C_Rio_de_janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Resposta rápida",
+   "titulo": "Para a maioria, é *mito*",
+   "texto": "A maioria dos condomínios está dispensada. A exigência atinge só parte deles, e a data prevista agora é **1º de março de 2027**. O prazo original era dezembro de 2026.",
+   "fonte": "Portas, consultado em 01/01/2027; Condomínio Interativo, 23/12/2026"
+  },
+  {
+   "tipo": "dado",
+   "kicker": "Notícia do dia",
+   "titulo": "O prazo *andou*",
+   "numero": "1º/3",
+   "legenda": "é a data prevista para parte dos condomínios começar a emitir nota",
+   "texto": "Já foi adiado duas vezes: de dezembro de 2026 para janeiro de 2027 e, agora, para março de 2027.",
+   "fonte": "Atos Conjuntos RFB/CGIBS nº 7/2026 e nº 27/2026 (DOU 23/12/2026), via Portas e Condomínio Interativo",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg/3840px-Port_Corporate_Tower_Building%2C_Rio_de_Janeiro%2C_Brazil.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Não confunda",
+   "titulo": "Nota fiscal não é *imposto novo*",
+   "texto": "Emitir nota só documenta a operação. Pagar IBS e CBS depende de o condomínio ser contribuinte, o que não vale para a maioria.",
+   "fonte": "Portas, consultado em 01/01/2027",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Facade_of_the_Rio_de_Janeiro_building.jpg/3840px-Facade_of_the_Rio_de_Janeiro_building.jpg",
+    "credito": "Foto: Apoptosical · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Salva este",
+   "titulo": "O que o síndico *faz agora*",
+   "chips": [
+    "Perguntar ao contador ou à administradora se o condomínio está dispensado",
+    "Conferir o cadastro e o sistema de cobrança",
+    "Separar receitas extras (salão, antena) da taxa dos moradores",
+    "Acompanhar a Receita Federal e o Comitê Gestor do IBS"
+   ],
+   "fonte": "Condomínio Interativo, 23/12/2026; Portas, 01/01/2027"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "Na hora de contratar",
+   "titulo": "E a nota da *fachada*?",
+   "texto": "Quando o condomínio contrata um serviço, como a lavagem da fachada, peça a nota fiscal de quem presta, além de ART e plano de trabalho em altura. (Boa prática, sem número.)",
+   "drone": "lateral",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/At_Rio_de_Janeiro_2019_060.jpg/3840px-At_Rio_de_Janeiro_2019_060.jpg",
+    "credito": "Foto: Mike Peel (mikepeel.net) · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Seu síndico já *checou isso?*",
+   "acoes": [
+    [
+     "Comenta",
+     "se o seu condomínio já recebeu aviso"
+    ],
+    [
+     "Manda",
+     "pro síndico do seu prédio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg/3840px-Pink_apartment_building_facade%2C_Rio_de_Janeiro.jpg",
+    "credito": "Foto: Wilfredo Rodríguez (Wilfredor) · Domínio público · Wikimedia Commons"
+   }
+  }
+ ],
+ "legenda": "Todo condomínio vai emitir nota fiscal em 2027? Para a maioria, não.\n\nA exigência atinge só parte dos condomínios, e a data prevista agora é 1º de março de 2027, depois de dois adiamentos. Emitir nota não é pagar imposto novo.\n\nO que o síndico faz agora: falar com o contador, conferir o cadastro e separar receitas extras da taxa dos moradores. E na hora de contratar a fachada, peça a nota, a ART e o plano de trabalho em altura.\n\nArrasta e salva o checklist.\n\nSeu síndico já checou isso? Manda pro síndico do seu prédio. Feliz 2027!\n\nFontes: Portas e Condomínio Interativo (23/12/2026). As páginas oficiais da Receita não foram abertas.",
+ "hashtags": [
+  "sindico",
+  "condominio",
+  "reformatributaria",
+  "rioemdados"
+ ],
+ "musica": {
+  "clima": "leve, de começo de ano, curiosidade",
+  "busca": [
+   "lo-fi new year",
+   "upbeat morning",
+   "light beat"
+  ]
+ },
+ "fontes": [
+  "https://portas.com.br/noticias/nota-fiscal-condominio-2027/ (consultado em 01/01/2027; páginas oficiais da Receita não abertas)",
+  "https://condominiointerativo.com.br/noticias/reforma-tributaria-cobranca-de-novos-impostos-e-adiada-para-marco-mas-obrigacoes-dos-condominios-continuam-em-janeiro (23/12/2026)"
+ ]
+}
