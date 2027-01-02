@@ -1,0 +1,104 @@
+{
+ "serie": "Rio em Dados",
+ "pilar": "Rio em Dados",
+ "alvo_envio": "o amigo que ama o Centro do Rio e história da cidade",
+ "slides": [
+  {
+   "tipo": "capa",
+   "titulo": "O maior acervo da América Latina mora num *prédio de 1910*",
+   "sub": "Rio em Dados · Biblioteca Nacional",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Fachada_Biblioteca_Nacional.jpg/3840px-Fachada_Biblioteca_Nacional.jpg",
+    "credito": "Foto: Diego Rego Monteiro · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Resposta rápida",
+   "titulo": "Tudo começou com *60 mil peças*",
+   "texto": "A coleção que viria a ser a Biblioteca Nacional chegou de Portugal com cerca de 60 mil peças: livros, manuscritos, mapas, gravuras e moedas. A data oficial de fundação é **29 de outubro de 1810**.",
+   "fonte": "Diário do Rio e Wikipedia (en), consultados em 02/01/2027"
+  },
+  {
+   "tipo": "dado",
+   "kicker": "O tamanho",
+   "titulo": "Hoje são *9 milhões*",
+   "numero": "9 mi",
+   "legenda": "de itens no acervo, segundo a Wikipédia (em inglês)",
+   "texto": "A Unesco a considera a maior biblioteca da América Latina e a sétima maior do mundo, segundo a mesma fonte.",
+   "fonte": "Wikipedia (en), National Library of Brazil, consultada em 02/01/2027"
+  },
+  {
+   "tipo": "foto",
+   "kicker": "A virada",
+   "titulo": "O prédio levou *5 anos*",
+   "texto": "A pedra fundamental foi lançada em **15 de agosto de 1905**. A inauguração veio em **29 de outubro de 1910**, exatos 100 anos depois da data de fundação da biblioteca.",
+   "fonte": "Diário do Rio e Wikipedia (en), consultados em 02/01/2027",
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Fachada_da_Biblioteca_Nacional.jpg/1920px-Fachada_da_Biblioteca_Nacional.jpg",
+    "credito": "Foto: Marc Ferrez, 1910 · Domínio público · Wikimedia Commons"
+   }
+  },
+  {
+   "tipo": "texto",
+   "kicker": "Olha a fachada",
+   "titulo": "Colunas, frontão e *bronze*",
+   "texto": "A entrada tem pórtico com seis colunas e frontão com relevos em bronze. O projeto é do engenheiro militar Sousa Aguiar, em estilo eclético, com neoclássico e art nouveau.",
+   "fonte": "Guia da Semana; Wikipedia (en), consultados em 02/01/2027"
+  },
+  {
+   "tipo": "texto",
+   "kicker": "E a fachada hoje?",
+   "titulo": "Prédio de *116 anos* pede olho atento",
+   "chips": [
+    "Relevo, coluna e ornamento têm cantos difíceis de ver do chão",
+    "Inspeção visual de perto ajuda a achar fissura e desgaste cedo",
+    "Bem histórico exige profissional habilitado e projeto de restauro",
+    "Drone com câmera mostra o que a vista de baixo não mostra"
+   ],
+   "drone": "lateral"
+  },
+  {
+   "tipo": "cta",
+   "titulo": "Você já *entrou* lá?",
+   "acoes": [
+    [
+     "Comenta",
+     "qual prédio do Centro você mais gosta"
+    ],
+    [
+     "Manda",
+     "pro amigo que ama o Centro do Rio"
+    ],
+    [
+     "Segue",
+     "pra ver o dado de amanhã"
+    ]
+   ],
+   "foto": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Vista_da_fachada_sul_do_Pal%C3%A1cio_Gustavo_Capanema.jpg/1920px-Vista_da_fachada_sul_do_Pal%C3%A1cio_Gustavo_Capanema.jpg",
+    "credito": "Foto: Henrique Liberal · CC BY-SA 4.0 · Wikimedia Commons (Palácio Capanema, Centro do Rio)"
+   }
+  }
+ ],
+ "legenda": "A maior biblioteca da América Latina mora num prédio de 1910.\n\nTudo começou com cerca de 60 mil peças vindas de Portugal. A fundação oficial é de 29 de outubro de 1810. O prédio atual levou 5 anos, de 1905 a 1910, e hoje o acervo chega a 9 milhões de itens, segundo a Wikipédia.\n\nPrédio histórico tem relevo, coluna e ornamento em altura, e isso pede olho atento na inspeção da fachada.\n\nArrasta pra ver a foto de 1910.\n\nQual prédio do Centro você mais gosta? Manda pro amigo que ama o Centro do Rio.\n\nFontes: Diário do Rio e Wikipedia (en), consultados em 02/01/2027.",
+ "hashtags": [
+  "rioemdados",
+  "bibliotecanacional",
+  "centrodorio",
+  "riodejaneiro"
+ ],
+ "musica": {
+  "clima": "curiosidade, história, leve",
+  "busca": [
+   "lo-fi jazz",
+   "bossa nova instrumental",
+   "cinematic piano"
+  ]
+ },
+ "fontes": [
+  "https://diariodorio.com/historia-da-biblioteca-nacional/ (consultado em 02/01/2027)",
+  "https://en.wikipedia.org/wiki/National_Library_of_Brazil (consultado em 02/01/2027)",
+  "https://www.guiadasemana.com.br/rio-de-janeiro/turismo/estabelecimento/biblioteca-nacional (consultado em 02/01/2027, via busca)"
+ ]
+}
